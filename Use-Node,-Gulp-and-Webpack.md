@@ -40,7 +40,7 @@ We use [Gulp](https://gulpjs.com/) or [Webpack](https://webpack.js.org/) to buil
 
 A JavaScript config file in the project root directory contains the configuration of the Gulp/Webpack tasks. On new projects, copy the Gulp config file from [the William Joseph boilerplate](https://github.com/WilliamJosephLtd/wj-craft-boilerplate). Check out the project’s Readme file before you start, as it should have details of the setup.
 
-## Set up Node
+### Set up Node
 Gulp and Webpack are built on Node, so you need to do the following to get ready to run the task:
 
 1. Open the project’s root directory folder in VS Code.
@@ -50,7 +50,7 @@ Gulp and Webpack are built on Node, so you need to do the following to get ready
 
 We’ve covered more details of the steps above in the previous sections of this document.
 
-## Run Gulp
+### Run Gulp
 Before we use Gulp, we need to have the Gulp CLI (Command Line Interface) installed globally on the device. Run the following to check if you already have it installed: `gulp -v`
 
 To install the Gulp CLI, run the following: `npm install --global gulp-cli`
@@ -59,12 +59,12 @@ Use this in the project’s root directory to run the Gulp task: `gulp`
 
 Leave the Gulp task open in the Terminal so that any changes to relevant files trigger the appropriate asset build task.
 
-## Run Webpack
+### Run Webpack
 Depending on the project, use either `npm start` or `npm run watch` in the project’s root directory to set Webpack in development mode. This will watch your asset files in a proxy server.
 
 When you’re ready to build the assets for production (so that they can be committed to Git), run the following in the project’s root directory: `npm run build`
 
-## Hot Reload
+### Hot Reload
 To see changes to the compiled CSS file (e.g. “main.css”) and JS file (e.g. “main.js”), you could refresh the page in your browser. But this slows you down plus it will reload everything on the page. We can use hot-reload to inject new versions of the files that you edited.
 
 We usually use [Browsersync](https://browsersync.io/) to hot-reload the site when changing the CSS or JS files. Running the Gulp task usually opens up the Browsersync proxy server. But if it doesn’t automatically open, we can manually visit the proxy server’s URL in the browser (which will usually be “localhost:3000”).
