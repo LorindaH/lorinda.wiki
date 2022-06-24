@@ -24,9 +24,7 @@ Then do the following:
 1. Open the project’s root directory in Terminal by opening the folder in VS Code and selecting the option from the toolbar (Terminal > New Terminal).
 2. To install the plugins, run the following in the root directory in Terminal: `composer install`
 3. Create the .env file from the .env.example file: `cp .env.example .env`
-4. In the .env file:
- - Check that the PRIMARY_SITE_URL value is empty before you create a local host.
- - Make sure you’re using the dev environment option (ENVIRONMENT=dev).
+4. In the .env file, check that the PRIMARY_SITE_URL value is empty before you create a local host and make sure you’re using the dev environment option (`ENVIRONMENT=dev`).
 5. Edit the .env file, adding the following (use quote marks if there is more than one word, i.e. blank space):
 SITE_NAME
 SITE_GROUP_NAME
