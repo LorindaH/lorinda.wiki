@@ -10,4 +10,4 @@ If there are any updates to the Craft CMS or plugins run the following commands 
 
 If there are any updates to the config file, you’ll see a notification in the Craft control panel that says, “Your project config YAML files contain pending changes.” You could click the button in the notification (labelled “Review”) and follow the instructions in the control panel but you’ll be given several options to choose from. It’s easier to run the following in the Terminal: `php craft project-config/apply`
 
-If you’ve made changes to the CSS or JS files run this to update the files called main.css and main.js: `gulp`
+If you’ve made changes to the CSS or JS files run the Gulp or Webpack task to update the files called main.css and main.js.
