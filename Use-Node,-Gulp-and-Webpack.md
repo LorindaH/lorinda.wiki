@@ -21,7 +21,7 @@ If there is a .nvmrc file in the project root directory, we can do the following
 1. Run this to download, compile, and install the specified version of Node: `nvm install`
 2. After it’s been installed, run this to use the specified version of Node: `nvm use`
 
-You could skip the first step and just run “nvm use”. Then if you get a message that the NVM version you need is not installed, follow the instructions in the message that appears in the Terminal. For example, if the message says, “You need to run ‘nvm install 14.15.5’ to install it before using it,” run: nvm install 14.15.5
+You could skip the first step and just run “nvm use”. Then if you get a message that the NVM version you need is not installed, follow the instructions in the message that appears in the Terminal. For example, if the message says, “You need to run ‘nvm install 14.15.5’ to install it before using it,” run: `nvm install 14.15.5`
 
 ## NPM (Node Package Manager)
 [NPM](https://www.npmjs.com/) is the command-line client that allows developers to install and publish Node.js packages.
@@ -38,7 +38,7 @@ We use [Gulp](https://gulpjs.com/) or [Webpack](https://webpack.js.org/) to buil
 - Watch the JS files in the “src” folders to build minified JS files in the “dist” folder.
 - Watch the image files in the “src” folders to save optimised versions in the “dist” folder. 
 
-A JavaScript config file in the project root directory contains the configuration of the Gulp/Webpack tasks. On new projects, copy the Gulp config file from [the William Joseph boilerplate](https://github.com/WilliamJosephLtd/wj-craft-boilerplate). Check out the project’s Readme file before you start, as it should have details of the setup.
+A JavaScript config file in the project root directory contains the configuration of the Gulp/Webpack tasks. Check out the project’s Readme file before you start, as it should have details of the setup.
 
 ### Set up Node
 Gulp and Webpack are built on Node, so you need to do the following to get ready to run the task:
