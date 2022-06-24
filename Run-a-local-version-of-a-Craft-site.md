@@ -25,11 +25,13 @@ Then do the following:
 2. To install the plugins, run the following in the root directory in Terminal: `composer install`
 3. Create the .env file from the .env.example file: `cp .env.example .env`
 4. In the .env file, check that the PRIMARY_SITE_URL value is empty before you create a local host and make sure you’re using the dev environment option (`ENVIRONMENT=dev`).
-5. Edit the .env file, adding the following (use quote marks if there is more than one word, i.e. blank space):
-SITE_NAME
-SITE_GROUP_NAME
-SYSTEM_EMAIL
-EMAIL_SENDER_NAME
+
+Edit the .env file, adding the following (use quote marks if there is more than one word, i.e. blank space):
+
+- SITE_NAME
+- SITE_GROUP_NAME
+- SYSTEM_EMAIL
+- EMAIL_SENDER_NAME
 
 Each Craft project should have a unique security key, which is shared between each of the environments that the project is installed on. If you already have a key to use, to set the key manually in .env find the following line, paste your security key inside the quotes and save the file (`SECURITY_KEY=""`).
 
