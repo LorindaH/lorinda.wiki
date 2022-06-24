@@ -12,7 +12,7 @@ To verify which version of NVM is installed, run the following: `command -v nvm`
 
 If there is no .nvmrc file, run this to install the latest release of Node: `nvm install node`
 
-Run this to install a specific version of Node (replace “<version>” with the version number, e.g. “16.13.1”): `nvm install <version>`
+Run this to install a specific version of Node (replace `<version>` with the version number, e.g. `16.13.1`): `nvm install <version>`
 
 After it’s been installed, run this to use a specific version of node: `nvm use <version>`
 
