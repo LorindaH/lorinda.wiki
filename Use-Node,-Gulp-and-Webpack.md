@@ -6,13 +6,13 @@ We don’t install Node from the Node.js website because this installs NPM in a 
 ## NVM (Node Version Manager)
 [NVM](https://github.com/nvm-sh/nvm) allows you to quickly install and use different versions of Node via the command line. To install NVM, use the following command in the Terminal: `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash`
 
-We can specify which version of Node to use for a project by adding the version number to a file called “.nvmrc” in the project root directory (the content of the .nvmrc file is just the version number, e.g. “16.13.1”). 
+We can specify which version of Node to use for a project by adding the version number to a file called “.nvmrc” in the project root directory (the content of the .nvmrc file is just the version number, e.g. “12.13.0”). 
 
 To verify which version of NVM is installed, run the following: `command -v nvm`
 
 If there is no .nvmrc file, run this to install the latest release of Node: `nvm install node`
 
-Run this to install a specific version of Node (replace `<version>` with the version number, e.g. `nvm install 16.13.1`): `nvm install <version>`
+Run this to install a specific version of Node (replace `<version>` with the version number, e.g. `nvm install 12.13.0`): `nvm install <version>`
 
 After it’s been installed, run this to use a specific version of node: `nvm use <version>`
 
@@ -21,7 +21,7 @@ If there is a .nvmrc file in the project root directory, we can do the following
 1. Run this to download, compile, and install the specified version of Node: `nvm install`
 2. After it’s been installed, run this to use the specified version of Node: `nvm use`
 
-You could skip the first step and just run “nvm use”. Then if you get a message that the NVM version you need is not installed, follow the instructions in the message that appears in the Terminal. For example, if the message says, “You need to run ‘nvm install 14.15.5’ to install it before using it,” run: `nvm install 14.15.5`
+You could skip the first step and just run “nvm use”. Then if you get a message that the NVM version you need is not installed, follow the instructions in the message that appears in the Terminal. For example, if the message says, “You need to run ‘nvm install 12.13.0’ to install it before using it,” run: `nvm install 12.13.0`
 
 ## NPM (Node Package Manager)
 [NPM](https://www.npmjs.com/) is the command-line client that allows developers to install and publish Node.js packages.
