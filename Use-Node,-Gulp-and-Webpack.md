@@ -59,6 +59,8 @@ Use this in the project’s root directory to run the Gulp task: `gulp`
 
 Leave the Gulp task open in the Terminal so that any changes to relevant files trigger the appropriate asset build task.
 
+If when you try to run the Gulp you get an error message in the Terminal saying, "zsh: command not found: gulp", run this to install Gulp globally (which will be accessible anywhere): `npm i --global gulp`
+
 ### Run Webpack
 Depending on the project, use either `npm start` or `npm run watch` in the project’s root directory to set Webpack in development mode. This will watch your asset files in a proxy server.
 
