@@ -41,6 +41,7 @@ Troubleshooting:
 
 - To start again if things aren’t working, delete the folder called “vendor” then run the following in the project’s root directory in the terminal and follow the instructions that appear in the terminal: composer install
 - You might need to open the composer.json file and delete lines 2-4 (name, description, type).
+- With the Grail site, when I try to run `composer install` I get an error message saying that some of the packages require "ext-imagick", which is missing from my system (it says, "Install or enable PHP's imagick extension"). The checkbox for this extension is already selected in my MAMP settings. I wasn't getting anywhere with the installation so I did what the error message suggested and ignored the extension and ran: `composer install --ignore-platform-req=ext-imagick --ignore-platform-req=ext-imagick`
 
 ## Step 2: Create a localhost
 It’s recommended to create a separate host for each website you create when using MAMP PRO. The first time you add a host, you will see a message telling you that the SSL environment must be set up first. Confirm this dialogue box by clicking the ‘OK’ button. 
