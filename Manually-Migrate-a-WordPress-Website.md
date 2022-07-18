@@ -63,3 +63,28 @@ Sometimes, web developers or hosting providers change the database table prefix.
 If you can’t see the inner pages, this might be because there is a problem with the .htaccess file. If the .htaccess file is missing from the root folder, or if the full stop is missing from the filename, when you visit an inner page, you see an error message that says, “Not Found. The requested document was not found on this server. Web Server at [domain name].” This is the server 404 page (plain white page), not the WordPress 404 page (which is styled like the rest of the site).
 
 It’s best to copy the .htaccess file from the old server. Alternatively, you can get the default WordPress content from here: https://wordpress.org/support/article/htaccess/
+
+## Troubleshooting
+### Blank screen (no more memory)
+If you visit the site and just get a blank white screen, your site might have run out of memory. To increase the PHP memory, add the following to the bottom of the .htaccess file: `php_value memory_limit 256M`
+
+Be careful because increasing the memory limit can sometimes make inefficiencies in WordPress harder to detect. Before increasing the memory limit in WordPress, try to uncover what is sucking up so much memory. Throwing more resources at a problem may cost a lot more in the long run, especially if you have to upgrade hosting plans. 
+
+One component of WordPress that is prone to issues if overlooked, is the version of PHP your hosting server is using. Not only does this compromise security, but the latest version, PHP 7.3, can handle as many as three as many requests per second as PHP 5.6. So updating to the latest version of PHP on your hosting server will make WordPress more efficient and negate the need to increase the memory limit in WordPress.
+
+### SSL error
+There’s no way to install a free Let’s Encrypt or AutoSSL certificate on a site before it uses the domain name. So you’ll just need to select the option in your browser to proceed anyway.
+
+### Permission denied
+When I tried to visit an image file on one site that I’d migrated, I got redirected to a page with an error message that says, “Forbidden – You don’t have permission to access this file.” In the log in Plesk, there are a lot of errors logged that say, “Permission denied.”
+
+The permissions seem to be incorrect on wp-content and its contained directories and files, which is causing the issues. It depends on the setup of the server that it came from. The current permissions are: The owner can do everything and no one else can even read it. If the files are owned by the webservers user that will work, but in our setup, there are multiple users that require access to them.
+
+Run the following via the command line in the httpdocs folder to change the permissions:
+
+`find . -type f -print0 | xargs -0 chmod 0644`
+
+`find . -type d -print0 | xargs -0 chmod 0755`
+
+### Requested document not found
+When I tried to visit an inner page or image file on a site that I’d migrated, I got a page with an error message that says, “Not Found – The requested document was not found on this server.” This was because the .htaccess file was missing.
