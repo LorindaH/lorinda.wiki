@@ -10,9 +10,9 @@ WordPress:
 * [Deploy changes from the remote repo](https://github.com/LorindaH/lorinda/wiki/Deploy-changes-from-the-remote-repo)
 
 Craft:
-* [Export and import the database](https://github.com/LorindaH/lorinda/wiki/Export-and-import-a-CMS-database)
+* [Export and import the database](https://github.com/LorindaH/lorinda/wiki/Export-and-import-a-CMS-database) (Same as for WordPress)
 * [Run a local version of a Craft site](https://github.com/LorindaH/lorinda/wiki/Run-a-local-version-of-a-Craft-site)
-* [Use Node, Gulp and Webpack](https://github.com/LorindaH/lorinda/wiki/Use-Node,-Gulp-and-Webpack)
+* [Use Node, Gulp and Webpack](https://github.com/LorindaH/lorinda/wiki/Use-Node,-Gulp-and-Webpack) (Same as for WordPress)
 * [Update a Craft site](https://github.com/LorindaH/lorinda/wiki/Update-a-Craft-site)
-* [Deploy changes from the remote repo](https://github.com/LorindaH/lorinda/wiki/Deploy-changes-from-the-remote-repo)
+* [Deploy changes from the remote repo](https://github.com/LorindaH/lorinda/wiki/Deploy-changes-from-the-remote-repo) (Same as for WordPress)
 
