@@ -1,4 +1,4 @@
-This is Lorinda's wiki which I'm using to store the Dev/WebOps information that I use all the time.
+This is Lorinda's wiki which she is using to store the Dev/WebOps information that she uses all the time.
 
 WordPress:
 * [Export and import the database](https://github.com/LorindaH/lorinda/wiki/Export-and-import-a-CMS-database)
