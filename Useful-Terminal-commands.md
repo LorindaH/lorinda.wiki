@@ -1,4 +1,4 @@
-Here are some commands I use. As well as using them in my Mac's Terminal app, you can access the Terminal in apps like Termius.
+Here are some commands I use in the Terminal. I use Termius to access the Terminal on remote/hosting servers.
 
 Use the Terminal in VSCode:
 1. Open the project’s root directory folder in VS Code.
