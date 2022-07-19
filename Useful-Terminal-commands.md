@@ -10,7 +10,7 @@ Navigate:
 
 Git commands:
 * Stash uncommitted changes on the server: `git stash`
-* Pull/update the branch assigned to the site in the Git configuration file: `git pull`
-* Tell Git to only update your branch if it can be fast-forwarded without creating new commits: `git pull --ff-only`
+* Pull/update the branch: `git pull`
+* Only update the branch if it can be fast-forwarded without creating new commits: `git pull --ff-only`
 * See what branch you are currently on: `git status`
 * Move to a different branch (replace "branch" with your branch name): `git checkout branch`
