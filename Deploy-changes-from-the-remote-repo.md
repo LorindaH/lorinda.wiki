@@ -10,8 +10,10 @@ To deploy to a site from a GitHub repo:
 2. Run the following to see the files in the directory: `ls -al`
 3. Go to the right directory, i.e. for the staging site, run: `cd staging`
 4. Run the following again to check if we’re in the right directory: `ls -al`
-5. Run the following to pull the branch assigned to the site: `git pull`
+5. Run the following to pull/update the branch assigned to the site in the Git configuration file: `git pull`
 6. Enter your username (LoriWJ) and for the password use your personal access token from GitHub (in 1Password). When it’s done, you’ll see a list of the edited files.
 7. If there are any updates to the Craft CMS, plugins or config file, then also update the site.
+
+If it says, "Already up to date," use `git status` to check that you're on the branch that you're trying to update. 
 
 [Some more useful commands ›](https://github.com/LorindaH/lorinda/wiki/Useful-Terminal-commands)
