@@ -2,7 +2,7 @@ Here are some commands I use in the Terminal. I use Termius to access the Termin
 1. Open the project’s root directory folder in VS Code.
 1. Select the option in the toolbar to open the Terminal (Terminal > New Terminal).
 
-Files:
+## Files
 * Go to a directory/folder (replace `<folder>` with your folder name): `cd <folder>`
 * Go up to the parent folder: `cd ../`
 * List files and directories without additional options: `ls`
@@ -11,22 +11,22 @@ Files:
 * List files and directories with additional information and hidden files: `ls -la` or `ls -al`
 * Duplicate a file (replace `<old>` with your existing file name and `<new>` with the name of the file you are creating): `cp <old> <new>`
 
-Git:
+## Git
 * Stash uncommitted changes: `git stash`
 * Pull/update the branch: `git pull`
 * Only update the branch if it can be fast-forwarded without creating new commits: `git pull --ff-only`
 * See what branch you are currently on: `git status`
 * Move to a different branch (replace `<branch>` with your branch name): `git checkout <branch>`
 
-Craft:
+## Craft
 * Apply all new migrations: `php craft migrate/all`
 * Update the project config YAML files: `php craft project-config/apply`
 * Set up Craft and generate a security key: `php craft setup`
 
-Composer:
+## Composer
 * Install the dependencies listed in the composer file (plugins, etc): `composer install`
 
-Node:
+## Node
 * Check Node is installed (you could also use “node --version”): `node -v`
 * Verify which version of NVM (Node Version Manager) is installed: `command -v nvm`
 * Install the latest release of Node: `nvm install node`
@@ -35,15 +35,15 @@ Node:
 * Download, compile and install the Node version specified in a .nvmrc file: `nvm install`
 * Use the version of Node specified in a .nvmrc file: `nvm use`
 
-NPM (Node Package Manager):
+## NPM (Node Package Manager)
 * Install the Node packages listed as dependencies in the package.json file using NPM (Node Package Manager): `npm install`
 * Install the Gulp CLI globally: `npm install --global gulp-cli`
 * Install Gulp globally: `npm i --global gulp`
 
-Gulp:
+## Gulp
 * Check if you have the Gulp CLI (Command Line Interface) installed: `gulp -v`
 * Run the Gulp task: `gulp`
 
-Webpack:
+## Webpack
 * Watch your asset files in a proxy server: `npm start` or `npm run watch`
 * Build the assets for production (so that they can be committed to Git): `npm run build`
