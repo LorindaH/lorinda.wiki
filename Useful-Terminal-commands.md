@@ -1,7 +1,8 @@
-Here are some commands I use. As well as using them in my Mac's Terminal app, you can access the Terminal in apps like VSCode or Termius.
+Here are some commands I use. As well as using them in my Mac's Terminal app, you can access the Terminal in apps like Termius.
 
-Open the project’s root directory folder in VS Code.
-Select the option in the toolbar to open the Terminal (Terminal > New Terminal).
+Use the Terminal in VSCode:
+1. Open the project’s root directory folder in VS Code.
+1. Select the option in the toolbar to open the Terminal (Terminal > New Terminal).
 
 Files:
 * Go to a directory/folder (replace `<folder>` with your folder name): `cd <folder>`
