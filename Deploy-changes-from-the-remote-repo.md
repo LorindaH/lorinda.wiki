@@ -13,3 +13,5 @@ To deploy to a site from a GitHub repo:
 5. Run the following to pull the branch assigned to the site: `git pull`
 6. Enter your username (LoriWJ) and for the password use your personal access token from GitHub (in 1Password). When it’s done, you’ll see a list of the edited files.
 7. If there are any updates to the Craft CMS, plugins or config file, then also update the site.
+
+[Some more useful commands ›](https://github.com/LorindaH/lorinda/wiki/Useful-Terminal-commands)
