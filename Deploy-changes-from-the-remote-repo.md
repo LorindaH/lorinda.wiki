@@ -13,12 +13,3 @@ To deploy to a site from a GitHub repo:
 5. Run the following to pull the branch assigned to the site: `git pull`
 6. Enter your username (LoriWJ) and for the password use your personal access token from GitHub (in 1Password). When it’s done, you’ll see a list of the edited files.
 7. If there are any updates to the Craft CMS, plugins or config file, then also update the site.
-
-Other useful commands:
-
-* Go up to the parent folder: `cd ../`
-* Stash uncommitted changes on the server: `git stash`
-* List files and directories without additional options: `ls`
-* List files and directories with additional information like date of creation: `ls -l`
-* List files and directories with hidden files: `ls -a`
-* List files and directories with additional information and hidden files: `ls -la` or `ls -al`
