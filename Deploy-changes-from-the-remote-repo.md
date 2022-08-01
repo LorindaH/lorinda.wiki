@@ -18,7 +18,7 @@ If it says, "Already up to date," use `git status` to check that you're on the b
 
 [Some more useful commands ›](https://github.com/LorindaH/lorinda/wiki/Useful-Terminal-commands)
 
-To specify the branch, in a folder named “.git” in the directory on the remote server that you want to pull to and add an ASCII text file to the folder called “config” that contains something like the following (change the URL):
+To specify the branch, in a folder named “.git” in the directory on the remote server that you want to pull to add an ASCII text file to the folder called "config". The git configuration file will contain something like the following (change the URL):
 
 ```
 [core]
