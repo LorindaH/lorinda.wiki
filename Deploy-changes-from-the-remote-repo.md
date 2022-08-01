@@ -17,3 +17,23 @@ To deploy to a site from a GitHub repo:
 If it says, "Already up to date," use `git status` to check that you're on the branch that you're trying to update. 
 
 [Some more useful commands ›](https://github.com/LorindaH/lorinda/wiki/Useful-Terminal-commands)
+
+To specify the branch, in a folder named “.git” in the directory on the remote server that you want to pull to and add an ASCII text file to the folder called “config” that contains something like the following (change the URL):
+
+```
+[core]
+    repositoryformatversion = 0
+    filemode = true
+    bare = false
+    logallrefupdates = true
+    ignorecase = true
+    precomposeunicode = true
+[remote "origin"]
+    url = https://github.com/WilliamJoseph1/repo.git
+    fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "master"]
+    remote = origin
+    merge = refs/heads/master
+[pull]
+    ff = only
+```
