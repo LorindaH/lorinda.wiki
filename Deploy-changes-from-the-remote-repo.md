@@ -1,8 +1,14 @@
-When you’re ready to publish your changes to the site, you deploy them from your remote repository (repo) to your live site (on the remote/hosting server). We usually deploy changes from the GitHub repo.
+When you’re ready to publish your changes to the site, you deploy them from your remote repository (repo) to your live site (on the remote/hosting server). We usually deploy changes from the project's GitHub repo.
+
+## Merge your branch
 
 Before you start, merge the branch you’re working on with the live site’s branch. The live branch will likely be called 'staging' for the staging site and 'master' or 'main' for the live site. You can merge the branch in the GitHub Desktop app or create a pull request in GitHub. 
 
+## Backup the database
+
 It’s also a good idea to download a backup of the live database (in case something goes wrong and you need to roll back the changes).
+
+## Deploy a GitHub repo
 
 To deploy to a site from a GitHub repo:
 
@@ -17,6 +23,8 @@ To deploy to a site from a GitHub repo:
 If it says, "Already up to date," use `git status` to check that you're on the branch that you're trying to update. 
 
 [Some more useful commands ›](https://github.com/LorindaH/lorinda/wiki/Useful-Terminal-commands)
+
+## Specify the repo
 
 To specify the repo, in the directory on the remote server that you want to pull to, add an ASCII text file named 'config' to a folder named '.git'. This git configuration file will contain something like the following (change the URL):
 
