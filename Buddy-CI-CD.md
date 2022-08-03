@@ -107,10 +107,8 @@ cd releases && ls -t | tail -n +11 | xargs rm -rf
 
 ## Atomic deployment workflow
 
-Learn more about atomic deployment workflow:
-
-Within the context of Craft CMS: 
+Learn more about atomic deployment workflow within the context of Craft CMS: 
 - From Ryan Irelan: https://craftquest.io/courses/deploying-craft-cms-3/7676
 - From Andrew Welch: https://nystudio107.com/blog/executing-atomic-deployments
 
-From Buddy: https://buddy.works/blog/introducing-atomic-deployments 
+Or from Buddy: https://buddy.works/blog/introducing-atomic-deployments 
