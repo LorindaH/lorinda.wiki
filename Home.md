@@ -15,4 +15,5 @@ This is Lorinda's wiki which she uses to store the Dev/WebOps information that s
 * [Use Node, Gulp and Webpack](https://github.com/LorindaH/lorinda/wiki/Use-Node,-Gulp-and-Webpack) (WordPress and Craft)
 * [Update a site](https://github.com/LorindaH/lorinda/wiki/Update-a-Craft-site) (Craft)
 * [Deploy changes from the remote repo](https://github.com/LorindaH/lorinda/wiki/Deploy-changes-from-the-remote-repo) (WordPress and Craft)
+* [Set up a database](https://github.com/LorindaH/lorinda/wiki/Set-up-a-database-in-for-a-Craft-site)
 
