@@ -1,50 +1,50 @@
 ## Workflow steps
-The workflow steps are loosely described here:
+We use atomic deployment workflow, which has zero downtime. The workflow steps are loosely described here:
 1. Files are pulled from Github.
 1. Run gulp build for the frontend assets. 
 1. Files are uploaded to the server.
 1. Run composer install.
 1. Import the .env file for the environment.
-1. Symlink the /web/assets/ folder to a folder elevated above the releases directory. This allows for local Craft asset volume storage to be used across multiple releases.
+1. Symlink the `/web/assets/` folder to a folder elevated above the releases directory. This allows for local Craft asset volume storage to be used across multiple releases.
 1. Tell Craft to backup the database, clear caches, run migrations and apply project config.
 1. If we get this far without an error, we update the current symlink to the latest release. If anything errors, then the deployment is halted.
 
-The deployment pipeline is not currently deployed automatically on a commit to the main branch but instead must be triggered manually by clicking the 'Run Pipeline' button in Buddy. We could trigger it to execute when a git push is run on the branch but we only get 120 executions per month.
+The deployment pipeline must be triggered manually by clicking the 'Run Pipeline' button in Buddy. We could trigger it to deploy automatically on a commit to the main branch but we only have 120 executions per month on the free account.
 
 ## Edit the server directory 
-Before you set up the pipeline, edit the directory on the server (use the file manager in cPanel or an FTP app):
-1. Add a folder named “prod” for our live site. We’d name the folder “staging” for a staging site.
-1. Add a folder named “shared” to the “prod” folder.
-1. Add a folder named “assets” to the “prod” folder (the SSH commands that we add to the pipeline in Buddy will create the symlink to this folder from the public folder).
-1. Upload the .env file and .htaccess file to the folder named “shared”.
+Before you set up the pipeline, edit the directory on the server (use the file manager in cPanel or an FTP app like Filezilla):
+1. Add a folder named "prod" for our live site. (We’d name this folder “staging” for a staging site.)
+1. Add a folder named "shared" to the "prod" folder.
+1. Add a folder named "assets" to the "prod" folder.
+1. Upload the .env file and .htaccess file to the folder named "shared".
 
 After you have run the pipeline, edit the directory by doing the following: 
 1. Connect to the hosting server via SSH (using an app like Termius).
-1. Run this to delete the folder named “public_html”: `rm -r public_html`
+1. Run this to delete the folder named "public_html": `rm -r public_html`
 1. Run this to create a symlink (short for symbolic link) to the public folder: `ln -s prod/current/web public_html`
 
 ## Set up a new pipeline
 To set up a new deployment pipeline:
-1. Sign up for a free account on [their website](https://buddy.works/). Set up a new account for each project using an email subaddress like lori+clientname@williamjoseph.co.uk
-1. Under ‘Integrations’, add GitHub using your GitHub username and personal access token.
-1. Select ‘Create new project’.
-1. Select your GitHub integration and select the project’s GitHub repo from the list.
-1. Select ‘Add new pipeline’ and name it “Deploy to production”.
-1. In the pipeline settings, select ‘Manually’ as the trigger and ‘Main’ as the branch under code scope. 
+1. Sign up for a free account on [their website](https://buddy.works/). Set up a new account for each project using an email subaddress, e.g. lori+clientname@williamjoseph.co.uk
+1. Under 'Integrations', add a GitHub integration using your GitHub username and personal access token.
+1. Select 'Create new project'.
+1. Select your GitHub integration and select the project's GitHub repo from the list.
+1. Select 'Add new pipeline' and name it "Deploy to production".
+1. In the pipeline settings, select 'Manually' as the trigger and ‘Main’ as the branch under code scope. 
 1. Select the plus sign to add the first action and select the Gulp action from the list of actions.
-1. Use the default settings for the Gulp action but change gulp to the following so we don’t get stuck trying to hot reload the site: gulp build
+1. Use the default settings for the Gulp action but change `gulp` to the following so we don’t get stuck trying to hot reload the site: `gulp build`
 1. Select the plus sign to add another action and select the Atomic Deployment template from the list. This adds two actions: one to upload the files and one for post-deployment.
 
 In the upload action, use the default settings except for the following:
-1. Select ‘Pipeline Filesystem’ as the source.
+1. Select 'Pipeline Filesystem' as the source.
 1. Add the hostname (e.g. cador.krystal.uk) and port (722 for Krystal hosting).
 1. Add the host username in the login field.
-1. Select ‘Password’ as the authentication mode and add the host password to the field.
-1. For the remote path, select the “deploy-cache” folder in the “prod” folder.
+1. Select 'Password' as the authentication mode and add the host password to the field.
+1. For the remote path, select the deploy-cache folder in the prod folder.
 
 In the post-deployment action, use the default settings except for the following:
 1. Change the entry in the SSH commands field to the one below.
-1. For the working directory, select the “prod” folder.
+1. For the working directory, select the prod folder.
 
 ## Post-deployment SSH commands
 
@@ -107,7 +107,7 @@ cd releases && ls -t | tail -n +11 | xargs rm -rf
 
 ## Atomic deployment workflow
 
-Learn more about atomic deployment workflow (which has zero downtime):
+Learn more about atomic deployment workflow:
 
 Within the context of Craft CMS: 
 - From Ryan Irelan: https://craftquest.io/courses/deploying-craft-cms-3/7676
