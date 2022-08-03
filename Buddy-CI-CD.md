@@ -24,7 +24,7 @@ After you have run the pipeline, edit the directory by doing the following:
 1. Run this to create a symlink (short for symbolic link) to the public folder: `ln -s prod/current/web public_html`
 
 ## Set up a new pipeline
-To set up a new pipeline:
+To set up a new deployment pipeline:
 1. Sign up for a free account on [their website](https://buddy.works/). Set up a new account for each project using an email subaddress like lori+clientname@williamjoseph.co.uk
 1. Under ‘Integrations’, add GitHub using your GitHub username and personal access token.
 1. Select ‘Create new project’.
