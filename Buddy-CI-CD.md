@@ -105,7 +105,7 @@ echo "Removing old releases"
 cd releases && ls -t | tail -n +11 | xargs rm -rf
 ```
 
-## Atomic Deployment Workflow
+## Atomic deployment workflow
 
 Learn more about atomic deployment workflow (which has zero downtime):
 
