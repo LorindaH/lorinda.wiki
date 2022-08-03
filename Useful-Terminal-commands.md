@@ -1,7 +1,7 @@
 ## Use the Terminal
 To open it on a Mac, open the Launchpad and search for "Terminal".
 
-I use Termius to access it on remote/hosting servers. 
+I use Termius to access the Terminal on remote/hosting servers via SSH. 
 
 I also use it in VSCode like this:
 1. Open the project’s root directory folder in VS Code.
