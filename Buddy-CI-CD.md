@@ -13,7 +13,7 @@ The deployment pipeline must be triggered manually by clicking the 'Run Pipeline
 
 ## Edit the server directory 
 Before you set up the pipeline, edit the directory on the server (use the file manager in cPanel or an FTP app like Filezilla):
-1. Add a folder named "prod" for our live site. (We’d name this folder “staging” for a staging site.)
+1. In the root directory, add a folder named "prod" for our live site. (We’d name this folder “staging” for a staging site.)
 1. Add a folder named "shared" to the "prod" folder.
 1. Add a folder named "assets" to the "prod" folder.
 1. Upload the .env file and .htaccess file to the folder named "shared".
