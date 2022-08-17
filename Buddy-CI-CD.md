@@ -14,39 +14,37 @@ The deployment pipeline must be triggered manually by clicking the 'Run Pipeline
 ## Edit the server directory 
 Before you set up the pipeline, edit the directory on the server (use the file manager in cPanel or an FTP app like Filezilla):
 1. In the root directory, add a folder named "prod" for our live site. (We’d name this folder “staging” for a staging site.)
-1. Add a folder named "shared" to the "prod" folder.
 1. Add a folder named "assets" to the "prod" folder.
-1. Upload the .env file and .htaccess file to the folder named "shared".
+1. Add a folder named "deploy-cache" to the "prod" folder.
+1. Add a folder named "shared" to the "prod" folder.
+1. Under 'Settings', select 'Show Hidden Files (dotfiles)'.
+1. Add the .env file to the folder named "shared".
+1. Add the .htaccess file to the folder named "shared".
+1. Delete the folder named "public_html".
 
-After you have run the pipeline, edit the directory by doing the following: 
-1. Connect to the hosting server via SSH (using an app like Termius).
-1. Run this to delete the folder named "public_html": `rm -r public_html`
-1. Run this to create a symlink (short for symbolic link) to the public folder: `ln -s prod/current/web public_html`
+After you have run the pipeline, connect to the hosting server via SSH (using an app like Termius) and run this to create a symlink (short for symbolic link) to the public folder: `ln -s prod/current/web public_html`
 
 ## Set up a new pipeline
 To set up a new deployment pipeline:
-1. Sign up for a free account on [their website](https://buddy.works/). Set up a new account for each project using an email subaddress, e.g. lori+clientname@williamjoseph.co.uk
-1. Under 'Integrations', add a GitHub integration using your GitHub username and personal access token.
-1. Select 'Create new project'.
+1. Sign up for a free account on [the Buddy website](https://buddy.works/). Set up a new account for each project using an email subaddress, e.g. lori+clientname@williamjoseph.co.uk
+1. Under 'Integrations', add a GitHub integration using your GitHub username as the name and your personal access token as the authorisation method.
+1. Select 'Projects' and 'New project'.
 1. Select your GitHub integration and select the project's GitHub repo from the list.
-1. Select 'Add new pipeline' and name it "Deploy to production".
-1. In the pipeline settings, select 'Manually' as the trigger and ‘Main’ as the branch under code scope. 
-1. Select the plus sign to add the first action and select the Gulp action from the list of actions.
+1. Select 'New pipeline' and name it "Deploy to production".
+1. In the pipeline settings, select 'Manually' as the trigger and ‘main’ as the branch under code scope. 
+1. Select 'Add pipeline' to confirm.
+1. For the first action, select the Gulp action from the list of actions.
 1. Use the default settings for the Gulp action but change `gulp` to the following so we don’t get stuck trying to hot reload the site: `gulp build`
-1. Select the plus sign to add another action and select the Atomic Deployment template from the list. This adds two actions: one to upload the files and one for post-deployment.
+1. Select the plus sign to add another action and select the Atomic Deployment template from under 'Upload'. This adds two actions: one to upload the files and one for post-deployment.
 
 In the upload action, use the default settings except for the following:
 1. Select 'Pipeline Filesystem' as the source.
-1. Add the hostname (e.g. cador.krystal.uk) and port (722 for Krystal hosting).
-1. Add the host username in the login field.
-1. Select 'Password' as the authentication mode and add the host password to the field.
-1. For the remote path, select the deploy-cache folder in the prod folder.
+1. Add the hostname (e.g. name.krystal.uk) and port (722 for Krystal hosting).
+1. Add the SSH username in the login field.
+1. Select 'Password' as the authentication mode and add the SSH password to the field.
+1. For the remote path, select the folder called "deploy-cache" that is in the "prod" folder.
 
-In the post-deployment action, use the default settings except for the following:
-1. Change the entry in the SSH commands field to the one below.
-1. For the working directory, select the prod folder.
-
-## Post-deployment SSH commands
+In the post-deployment action, use the default settings except change the working directory to the "prod" folder and change the entry in the SSH commands field to the following:
 
 ```
 # If we've got this far, we can symlink current to our new release
