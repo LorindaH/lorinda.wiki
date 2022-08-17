@@ -44,7 +44,7 @@ In the upload action, use the default settings except for the following:
 1. Select 'Password' as the authentication mode and add the SSH password to the field.
 1. For the remote path, select the folder called "prod".
 
-In the post-deployment action, use the default settings except change the working directory to the "prod" folder and change the entry in the SSH commands field to the following:
+In the post-deployment action, use the default settings except change the entry in the SSH commands field to the following:
 
 ```
 # If we've got this far, we can symlink current to our new release
