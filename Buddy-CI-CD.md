@@ -19,7 +19,7 @@ Before you set up the pipeline, edit the directory on the server (use the file m
 1. Add a folder named "shared" to the "prod" folder.
 1. Under 'Settings', select 'Show Hidden Files (dotfiles)'.
 1. Add the .env file to the folder named "shared".
-1. In the .env file, change the environment to “staging” and edit the values for the database name, database username, database password and primary site URL.
+1. In the .env file, change the environment to "staging" and edit the values for the database name, database username, database password and primary site URL.
 1. Add the .htaccess file to the folder named "shared".
 1. Delete the folder named "public_html".
 
