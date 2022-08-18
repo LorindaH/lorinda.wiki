@@ -26,7 +26,7 @@ Before you set up the pipeline, edit the directory on the server (use the file m
 1. Add the .htaccess file to the folder named "shared".
 1. Delete the folder named "public_html".
 
-After you have run the pipeline, connect to the hosting server via SSH (using an app like Termius) and run this to create a symlink (short for symbolic link) to the public folder: `ln -s prod/current/web public_html`
+After you have run the pipeline, connect to the hosting server via SSH (using an app like Termius) and run this to create a symlink (short for symbolic link) to the public folder: `ln -s prod/current/web/ public_html`
 
 ## Set up a new pipeline
 To set up a new deployment pipeline:
