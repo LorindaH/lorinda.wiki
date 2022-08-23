@@ -32,6 +32,7 @@ To make a copy of the William Joseph boilerplate, do the following:
    1. `git remote set-url origin https://github.com/WilliamJosephLtd/reponame.git`
    1. `git push -u origin main`
 1. Back in GitHub Desktop, add the new repo (Add > Add Existing Repository).
+1. Edit the readme file and package.json to replace the boilerplate details.
 1. Follow the instructions below for cloning an existing repo.
 
 ### Clone an existing site
