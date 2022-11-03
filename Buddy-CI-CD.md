@@ -102,9 +102,9 @@ echo "Linking current to revision: $BUDDY_EXECUTION_REVISION"
 rm -f current
 ln -s releases/$BUDDY_EXECUTION_REVISION current
 
-# Trim releases beyond the last 10
+# Trim releases beyond the last 3
 echo "Removing old releases"
-cd releases && ls -t | tail -n +11 | xargs rm -rf
+cd releases && ls -t | tail -n +4 | xargs rm -rf
 ```
 
 ## Atomic deployment workflow
