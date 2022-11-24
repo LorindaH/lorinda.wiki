@@ -1,6 +1,6 @@
-We use [MAMP](https://www.mamp.info/) to create a website locally on our device. If you haven’t installed it already, follow [these instructions](https://docs.google.com/document/d/1xAYRNeycmyeVWFy-cj8D4eRD9Oav7fN8eQj5vTcyBSg/edit?usp=sharing).
+## Composer
 
-You also need to make sure you have [Composer](https://docs.google.com/document/d/1ZxSep3daii_cFJyfjjTDwiE1EMl4CnaomBnKz8NYd1U/edit?usp=sharing) installed on the device. You should be running Composer 1.3.0 or later. You can find out your installed version of Composer run the following from your terminal: `composer -v`
+Before you start, make sure you have [Composer](https://docs.google.com/document/d/1ZxSep3daii_cFJyfjjTDwiE1EMl4CnaomBnKz8NYd1U/edit?usp=sharing) installed on the device. You should be running Composer 1.3.0 or later. You can find out your installed version of Composer run the following from your terminal: `composer -v`
 
 If that outputs something lower than 1.3.0, run the following to update your Composer installation: `composer self-update`
 
@@ -63,6 +63,20 @@ Troubleshooting:
 - With the Grail site, when I try to run `composer install` I get an error message saying that some of the packages require "ext-imagick", which is missing from my system (it says, "Install or enable PHP's imagick extension"). The checkbox for this extension is already selected in my MAMP settings. I wasn't getting anywhere with the installation so I did what the error message suggested and ignored the extension and ran: `composer install --ignore-platform-req=ext-imagick --ignore-platform-req=ext-imagick`
 
 ## Step 2: Create a localhost
+
+### DDEV
+The best way to create a website locally on our device is to use DDEV. If you haven’t installed it already, set up an account on [Docker Hub](https://hub.docker.com/), download Docker Desktop and install it. Then instal [DDEV-Local](https://ddev.com/get-started/) by doing the following:
+
+1. Open the Terminal.
+2. Run this to install Homebrew: `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
+3. Run the two commands that appear in the Terminal to add Homebrew to your PATH (`echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/lorinda/.zprofile` and `eval "$(/opt/homebrew/bin/brew shellenv)"`).
+4. Run this to install DDEV-Local: `brew tap drud/ddev && brew install ddev`
+
+Once you have Docker Desktop up and running, run: `ddev start`
+
+### MAMP PRO
+We used to use [MAMP](https://www.mamp.info/) to create a website locally on our device. If you haven’t installed it already, follow [these instructions](https://docs.google.com/document/d/1xAYRNeycmyeVWFy-cj8D4eRD9Oav7fN8eQj5vTcyBSg/edit?usp=sharing).
+
 It’s recommended to create a separate host for each website you create when using MAMP PRO. The first time you add a host, you will see a message telling you that the SSL environment must be set up first. Confirm this dialogue box by clicking the ‘OK’ button. 
 
 To create a new host, do the following: 
