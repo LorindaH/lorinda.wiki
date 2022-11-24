@@ -64,17 +64,6 @@ Troubleshooting:
 
 ## Step 2: Create a localhost
 
-### DDEV
-The best way to create a website locally on our device is to use DDEV. If you haven’t installed it already, set up an account on [Docker Hub](https://hub.docker.com/), download Docker Desktop and install it. Then instal [DDEV-Local](https://ddev.com/get-started/) by doing the following:
-
-1. Open the Terminal.
-2. Run this to install Homebrew: `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
-3. Run the two commands that appear in the Terminal to add Homebrew to your PATH (`echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/lorinda/.zprofile` and `eval "$(/opt/homebrew/bin/brew shellenv)"`).
-4. Run this to install DDEV-Local: `brew tap drud/ddev && brew install ddev`
-
-Once you have Docker Desktop up and running, run: `ddev start`
-
-### MAMP PRO
 We used to use [MAMP](https://www.mamp.info/) to create a website locally on our device. If you haven’t installed it already, follow [these instructions](https://docs.google.com/document/d/1xAYRNeycmyeVWFy-cj8D4eRD9Oav7fN8eQj5vTcyBSg/edit?usp=sharing).
 
 It’s recommended to create a separate host for each website you create when using MAMP PRO. The first time you add a host, you will see a message telling you that the SSL environment must be set up first. Confirm this dialogue box by clicking the ‘OK’ button. 
