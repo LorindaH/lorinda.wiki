@@ -30,4 +30,4 @@ To make a copy of the William Joseph boilerplate, do the following:
    1. `git push -u origin main`
 1. Back in GitHub Desktop, add the new repo (Add > Add Existing Repository).
 1. Edit the readme file and package.json to replace the boilerplate details.
-1. Follow the instructions below for cloning an existing repo.
+1. Follow [the instructions for cloning an existing repo](https://github.com/LorindaH/lorinda/wiki/Clone-an-existing-Craft-site).
