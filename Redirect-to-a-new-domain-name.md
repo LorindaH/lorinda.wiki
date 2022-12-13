@@ -57,7 +57,7 @@ RewriteRule ^sub-dir/index\.php$ /path-to-new-location/? [L,R=301]
 - Original URL: http://www.example.com/old-page/
 - Desired destination URL: http://www.example.com/new-page/
 ```
-# Redirect one clean URL to a new clean URL:
+# Redirect one clean URL to a new clean URL
 RewriteEngine On
 RewriteRule ^old-page/?$ $1/new-page$2 [R=301,L]
 ```
@@ -79,6 +79,7 @@ RewriteRule ^/?category/([^/d]+)/?$ index.php?category=$1 [L,QSA]
 ```
 
 ##Code explanation## 
+
 - Options +FollowSymLinks is an Apache directive, a prerequisite for mod_rewrite.
 - RewriteEngine On enables mod_rewrite.
 - RewriteRule defines a particular rule.
