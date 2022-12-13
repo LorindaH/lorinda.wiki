@@ -78,7 +78,7 @@ RewriteEngine On
 RewriteRule ^/?category/([^/d]+)/?$ index.php?category=$1 [L,QSA]
 ```
 
-##Code explanation## 
+## Code explanation 
 
 - Options +FollowSymLinks is an Apache directive, a prerequisite for mod_rewrite.
 - RewriteEngine On enables mod_rewrite.
