@@ -8,6 +8,7 @@ This is Lorinda's wiki which she uses to store the Dev/WebOps information that s
 * [Run a local version of a site](https://github.com/LorindaH/lorinda/wiki/Run-a-local-version-of-a-WordPress-site) (WordPress)
 * [Use Node, Gulp and Webpack](https://github.com/LorindaH/lorinda/wiki/Use-Node,-Gulp-and-Webpack) (WordPress and Craft)
 * [Deploy changes from the remote repo](https://github.com/LorindaH/lorinda/wiki/Deploy-changes-from-the-remote-repo) (WordPress and Craft)
+* [Redirect to a new domain name](https://github.com/LorindaH/lorinda/wiki/Redirect-to-a-new-domain-name) (WordPress and Craft)
 
 ## Craft
 * [Export and import the database](https://github.com/LorindaH/lorinda/wiki/Export-and-import-a-CMS-database) (WordPress and Craft)
@@ -17,4 +18,6 @@ This is Lorinda's wiki which she uses to store the Dev/WebOps information that s
 * [Deploy changes from the remote repo in the Terminal](https://github.com/LorindaH/lorinda/wiki/Deploy-changes-from-the-remote-repo) (WordPress and Craft)
 * [Deploy changes from the remote repo using Buddy](https://github.com/LorindaH/lorinda/wiki/Buddy-CI-CD) (Craft)
 * [Set up a database](https://github.com/LorindaH/lorinda/wiki/Set-up-a-database-in-for-a-Craft-site) (Craft)
+* [Redirect to a new domain name](https://github.com/LorindaH/lorinda/wiki/Redirect-to-a-new-domain-name) (WordPress and Craft)
+
 
