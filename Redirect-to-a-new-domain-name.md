@@ -36,8 +36,8 @@ RewriteCond %{REQUEST_URI} ^/subdirname/(.*)$
 RewriteRule ^(.*) http://www.newdomain.com/%1 [R=302,NC]
 ```
 
-Original URL: http://www.example.com/index.php?id=1
-Desired destination URL: http://www.example.com/path-to-new-location/
+- Original URL: http://www.example.com/index.php?id=1
+- Desired destination URL: http://www.example.com/path-to-new-location/
 ```
 # Rewrite and redirect URLs with query parameters (files placed in the root directory)
 RewriteEngine on
@@ -45,8 +45,8 @@ RewriteCond %{QUERY_STRING} id=1
 RewriteRule ^index\.php$ /path-to-new-location/? [L,R=301]
 ```
 
-Original URL: http://www.example.com/sub-dir/index.php?id=1
-Desired destination URL: http://www.example.com/path-to-new-location/
+- Original URL: http://www.example.com/sub-dir/index.php?id=1
+- Desired destination URL: http://www.example.com/path-to-new-location/
 ```
 # Redirect URLs with query parameters (files placed in a subdirectory)
 RewriteEngine on
@@ -54,31 +54,31 @@ RewriteCond %{QUERY_STRING} id=1
 RewriteRule ^sub-dir/index\.php$ /path-to-new-location/? [L,R=301]
 ```
 
-Original URL: http://www.example.com/old-page/
-Desired destination URL: http://www.example.com/new-page/
+- Original URL: http://www.example.com/old-page/
+- Desired destination URL: http://www.example.com/new-page/
 ```
 # Redirect one clean URL to a new clean URL:
 RewriteEngine On
 RewriteRule ^old-page/?$ $1/new-page$2 [R=301,L]
 ```
 
-Original URL: http://www.example.com/index.php?id=100
-Desired destination URL: http://www.example.com/100/
+- Original URL: http://www.example.com/index.php?id=100
+- Desired destination URL: http://www.example.com/100/
 ```
 # Rewrite and redirect URLs with query parameter to directory-based structure, retaining query string in URL root level
 RewriteEngine On
 RewriteRule ^([^/d]+)/?$ index.php?id=$1 [QSA]
 ```
 
-Original URL: http://www.example.com/index.php?category=fish
-Desired destination URL: http://www.example.com/category/fish/
+- Original URL: http://www.example.com/index.php?category=fish
+- Desired destination URL: http://www.example.com/category/fish/
 ```
 # Rewrite URLs with query parameter to directory-based structure, retaining query string parameter in URL subdirectory
 RewriteEngine On
 RewriteRule ^/?category/([^/d]+)/?$ index.php?category=$1 [L,QSA]
 ```
 
-##Code explanation
+##Code explanation## 
 - Options +FollowSymLinks is an Apache directive, a prerequisite for mod_rewrite.
 - RewriteEngine On enables mod_rewrite.
 - RewriteRule defines a particular rule.
