@@ -49,7 +49,7 @@ The third step is to create an admin account. The final step is to define the fo
 
 Select "Finish up" to complete the setup process. A few seconds later, you should have a working Craft install. If it was successful, Craft will redirect you to the control panel.
 
-The alternative way to set up Craft and generate a security key is to run the following in the root directory in Terminal: `php craft setup`
+The alternative way to set up Craft and generate a security key is to run the following in the root directory in Terminal: `ddev php craft setup`
 
 ## Step 5: Import the images
 If you're cloning an existing site, you'll need to import the images before the site looks like the live one. To get the image files, FTP/SFTP/SSH to the live site and copy the assets folder in the public folder (web or public_html).
