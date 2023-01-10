@@ -15,6 +15,7 @@ I also use it in VSCode like this:
 * List files and directories with hidden files: `ls -a`
 * List files and directories with additional information and hidden files: `ls -la` or `ls -al`
 * Duplicate a file (replace `<old>` with your existing file name and `<new>` with the name of the file you are creating): `cp <old> <new>`
+* See the contents of a file (replace `<file name>` with your file name, e.g. `cat .env`): `cat <file name>`
 
 ## Git
 * Stash uncommitted changes: `git stash`
