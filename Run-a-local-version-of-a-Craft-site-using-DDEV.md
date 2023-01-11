@@ -12,7 +12,7 @@ Create a new Craft site: [https://github.com/LorindaH/lorinda/wiki/Create-a-new-
 First, open Docker Desktop.
 
 If the project doesn't already have a folder called "ddev", run: `ddev config`
-When you're asked for the docroot path, use the public folder name (e.g. "web" or "public_html").
+When you're asked for the docroot path, use the public folder name (e.g. `web` or `public_html`).
 
 To start the project configured in the folder called "ddev", run this: `ddev start`
 
