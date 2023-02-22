@@ -17,6 +17,12 @@ I also use it in VSCode like this:
 * Duplicate a file (replace `<old>` with your existing file name and `<new>` with the name of the file you are creating): `cp <old> <new>`
 * See the contents of a file (replace `<file name>` with your file name, e.g. `cat .env`): `cat <file name>`
 
+To edit a file: 
+* Open the file using the nano command (replace `<file name>` with your file name, e.g. `nano .env`): `nano <file name>`
+* Make your desired changes. Note that you can use the arrow keys to move around in the file.
+* Press the "CTRL" and "X" keys to close the file. 
+* You will be prompted to save your changes; press the "y" key to save your changes and then press enter to exit.
+
 ## Git
 * Stash uncommitted changes: `git stash`
 * Pull/update the branch: `git pull`
