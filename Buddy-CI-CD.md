@@ -30,7 +30,7 @@ After you have run the pipeline, connect to the hosting server via SSH (using an
 
 ## Set up a new pipeline
 To set up a new deployment pipeline:
-1. Sign up for a free account on [the Buddy website](https://buddy.works/). Set up a new account for each project using an email subaddress, e.g. lori+clientname@williamjoseph.co.uk
+1. Log in to William Joseph's Buddy account or sign up for a free account on [the Buddy website](https://buddy.works/) (using an email subaddress, e.g. lori+clientname@williamjoseph.co.uk).
 1. Under 'Integrations', add a GitHub integration using your GitHub username as the name and your personal access token as the authorisation method.
 1. Select 'Projects' and 'New project'.
 1. Select your GitHub integration and select the project's GitHub repo from the list.
