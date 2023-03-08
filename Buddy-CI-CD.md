@@ -107,6 +107,16 @@ echo "Removing old releases"
 cd releases && ls -t | tail -n +4 | xargs rm -rf
 ```
 
+## Duplicate a pipeline
+
+To set up a deployment pipeline for a staging site:
+
+1. Duplicate the pipeline set up for the production site.
+1. In the pipeline settings, change the name to 'Deploy to staging' and the branch to 'staging'.
+1. In the settings for the 'Upload files to Krystal' action, change the target path to use the staging site's folder.
+1. In the settings for the post-deployment action, change the target path to use the staging site's folder.
+1. Run the pipeline to deploy the files.
+
 ## Atomic deployment workflow
 
 Learn more about atomic deployment workflow within the context of Craft CMS: 
