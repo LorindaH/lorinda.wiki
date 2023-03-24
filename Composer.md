@@ -1,4 +1,4 @@
-## Instal Composer
+## Instal
 
 To install Composer on your device globally, run the following in your terminal:
 ```
@@ -12,23 +12,23 @@ You want to put the composer.phar into a directory on your PATH, so you can simp
 
 Documentation: https://getcomposer.org/download/ 
 
-## Check version
+## Check the version
 
 Run the following to check which version is being used globally: `composer -V`
 
 To check which version the local site is using, run: `ddev composer`
 
-## Update to Composer v2
+## Update to Composer 2
 
-If you have any sites on Krystal's hosting servers running Composer 1 and you need or want to upgrade to v2, then run:
+If you have any sites on Krystal's hosting servers running Composer 1 and you need or want to upgrade to Composer 2, then run:
 `sed -i '/alias composer=\/opt\/krystal\/composer1/d' .bashrc`
 
-Then log out of the terminal and back in again. Composer 2 will now be up and running. Be careful doing this though as there are differences between Composer v1 and v2 (we usually get Joe to update any custom modules first).
+Then log out of the terminal and back in again. Composer 2 will now be up and running. Be careful doing this though as there are differences between Composer 1 and 2 (we usually get Joe to update any custom modules first).
 
-## Downgrade to Composer v1
+## Downgrade to Composer 1
 
-This is for if Composer v1 is specified in the DDEV config file but the local site is using Composer v2. This can cause errors if things have been depreciated. 
+If `composer_version: "1"` is specified in the DDEV config file (.ddev > config.yaml), but the local site is using Composer 2, you can errors for things that have been depreciated. 
 
-To get Composer v1 running locally, run `ddev restart` and then `ddev composer install --no-interaction --prefer-dist --optimize-autoloader`.
+To get Composer 1 running locally, run `ddev restart` and then `ddev composer install --no-interaction --prefer-dist --optimize-autoloader`.
 
 Then run `ddev composer dump-autoload -a` to regenerate any autoload files. 
