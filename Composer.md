@@ -12,9 +12,9 @@ You want to put the composer.phar into a directory on your PATH, so you can simp
 
 Documentation: https://getcomposer.org/download/ 
 
-## Check Composer Version
+## Check version
 
-Run the following to chack what version is being run globally: `composer -V`
+Run the following to check which version is being used globally: `composer -V`
 
 To check which version the local site is using, run: `ddev composer`
 
