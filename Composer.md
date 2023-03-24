@@ -32,3 +32,7 @@ If `composer_version: "1"` is specified in the DDEV config file (.ddev > config.
 To get Composer 1 running locally, run `ddev restart` and then `ddev composer install --no-interaction --prefer-dist --optimize-autoloader`.
 
 Then run `ddev composer dump-autoload -a` to regenerate any autoload files. 
+
+## Use it to install the CMS and plugins
+
+Run the following to install the ver­sions of the Craft CMS or plugins in the composer.lock file: `composer install`
