@@ -20,10 +20,10 @@ To check which version the local site is using, run: `ddev composer`
 
 ## Update to Composer v2
 
-If you have any Krystal sites running Composer 1 and you need or want to upgrade to v2, then run:
+If you have any sites on Krystal's hosting servers running Composer 1 and you need or want to upgrade to v2, then run:
 `sed -i '/alias composer=\/opt\/krystal\/composer1/d' .bashrc`
 
-Then log out of the terminal and back in again. Composer 2 will now be up and running. Be careful doing this though as there are differences between Composer v1 and v2.
+Then log out of the terminal and back in again. Composer 2 will now be up and running. Be careful doing this though as there are differences between Composer v1 and v2 (we usually get Joe to update any custom modules first).
 
 ## Downgrade to Composer v1
 
