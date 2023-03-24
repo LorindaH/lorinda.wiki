@@ -1,4 +1,4 @@
-## Instal
+## Installation
 
 To install Composer on your device globally, run the following in your terminal:
 ```
