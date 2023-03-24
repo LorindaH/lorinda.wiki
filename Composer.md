@@ -12,18 +12,22 @@ You want to put the composer.phar into a directory on your PATH, so you can simp
 
 Documentation: https://getcomposer.org/download/ 
 
-## Update to Composer 2
+## Check Composer Version
+
+Run the following to chack what version is being run globally: `composer -V`
+
+To check which version the local site is using, run: `ddev composer`
+
+## Update to Composer v2
 
 If you have any Krystal sites running Composer 1 and you need or want to upgrade to v2, then run:
 `sed -i '/alias composer=\/opt\/krystal\/composer1/d' .bashrc`
 
-Then log out of the terminal and back in again. Composer 2 will now be up and running. Be careful doing this though as there are differences between Composer 1 and 2.
+Then log out of the terminal and back in again. Composer 2 will now be up and running. Be careful doing this though as there are differences between Composer v1 and v2.
 
-## Downgrade to Composer 1
+## Downgrade to Composer v1
 
 This is for if Composer v1 is specified in the DDEV config file but the local site is using Composer v2. This can cause errors if things have been depreciated. 
-
-The usual command only checks what version of Composer you are running globally (`composer -V`), so run `ddev composer` to check which version the local site is using.
 
 To get Composer v1 running locally, run `ddev restart` and then `ddev composer install --no-interaction --prefer-dist --optimize-autoloader`.
 
