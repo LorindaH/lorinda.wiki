@@ -5,6 +5,7 @@ This is Lorinda's wiki which she uses to store the Dev/WebOps information that s
 * [Deploy changes from the remote repo in the Terminal](https://github.com/LorindaH/lorinda/wiki/Deploy-changes-from-the-remote-repo)
 * [Redirect to a new domain name](https://github.com/LorindaH/lorinda/wiki/Redirect-to-a-new-domain-name)
 * [Use Node, Gulp and Webpack](https://github.com/LorindaH/lorinda/wiki/Use-Node,-Gulp-and-Webpack)
+* [Use Composer](https://github.com/LorindaH/lorinda/wiki/Use-Composer)
 
 ## WordPress
 * [Manually migrate a site](https://github.com/LorindaH/lorinda/wiki/Manually-Migrate-a-WordPress-Website)
