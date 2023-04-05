@@ -32,7 +32,7 @@ To edit a file:
 
 ## Craft
 * Apply all new migrations: `php craft migrate/all`
-* Update the project config YAML files: `php craft project-config/apply`
+* Apply the changes in the project config YAML files: `php craft project-config/apply`
 * Set up Craft and generate a security key: `php craft setup`
 
 ## Composer
