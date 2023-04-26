@@ -59,5 +59,7 @@ If you're setting up an existing site that has a file called "gulpfile.js", then
 
 Use Gulp or Webpack: https://github.com/LorindaH/lorinda/wiki/Use-Node,-Gulp-and-Webpack
 
-## phpMyAdmin
-To open the local database in phpMyAdmin, use port 8036 in the URL, e.g. http://newproject.ddev.site:8036. Note that it doesn't support HTTPS, so you'll get an error about the SSL if unless you use HTTP.
+## Open local database
+To open the local database in phpMyAdmin, use port 8036 in the URL, e.g. http://newproject.ddev.site:8036. Note that it doesn't support HTTPS, so use HTTP or you'll get an error about the SSL.
+
+To open the local database in Sequel Pro, run this in the Terminal: `ddev sequelpro`
