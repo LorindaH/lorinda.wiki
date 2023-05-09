@@ -7,12 +7,12 @@ You’d need to follow these steps when:
 
 If there are any updates to the Craft CMS or plugins run the following commands in the Terminal:
 
-1. Run the following to install the ver­sions of the Craft CMS or plugins in the composer.lock file: `composer install`
-2. Run the following to apply all new migrations (migrations are PHP classes that make one-time changes to the system): `php craft migrate/all`
+1. To install the ver­sions of the Craft CMS or plugins in the composer.lock file, run `composer install` or `ddev composer install` if it's on your local site.
+2. To apply all new migrations (migrations are PHP classes that make one-time changes to the system), run `php craft migrate/all` or `ddev php craft migrate/all` if it's on your local site.
 
 ## Update the project config
 
-If there are any updates to the config file, you’ll see a notification in the Craft control panel that says, “Your project config YAML files contain pending changes.” You could click the button in the notification (labelled “Review”) and follow the instructions in the control panel but you’ll be given several options to choose from. It’s easier to run the following in the Terminal: `php craft project-config/apply`
+If there are any updates to the config file, you’ll see a notification in the Craft control panel that says, “Your project config YAML files contain pending changes.” You could click the button in the notification (labeled “Review”) and follow the instructions in the control panel but you’ll be given several options to choose from. It’s easier to run `php craft project-config/apply` or `ddev php craft project-config/apply` if it's on your local site.
 
 ## Update the CSS or JS files
 
