@@ -5,7 +5,7 @@ We use atomic deployment workflow, which has zero downtime. The workflow steps a
 1. Files are uploaded to the server.
 1. Run composer install.
 1. Import the .env file for the environment.
-1. Symlink the `/web/assets/` folder to a folder elevated above the releases directory. This allows for local Craft asset volume storage to be used across multiple releases.
+1. Symlink the assets folder to a folder elevated above the releases directory. This allows for local Craft asset volume storage to be used across multiple releases.
 1. Tell Craft to backup the database, clear caches, run migrations and apply project config.
 1. If we get this far without an error, we update the current symlink to the latest release. If anything errors, then the deployment is halted.
 
