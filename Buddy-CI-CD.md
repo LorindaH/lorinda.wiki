@@ -23,11 +23,16 @@ Before you set up the pipeline, edit the directory on the server (use the file m
 1. In the .env file:
    1. Change the environment to "staging".
    1. Add the values for the app ID and security key (copy them from the local site).
-   1. Add the staging site's database name, database username, database password and primary site URL.
+   1. Add the staging site's database name, database username, database password, and primary site URL.
 1. Add the .htaccess file to the folder named "shared".
-1. Delete the folder named "public_html".
 
-After you have run the pipeline, connect to the hosting server via SSH (using an app like Termius) and run this to create a symlink (short for symbolic link) to the public folder: `ln -s prod/current/web/ public_html`
+After you have run the pipeline:
+1. Delete the folder named "public_html".
+1. Run this command to create a symlink (short for symbolic link) to the public folder: `ln -s prod/current/web/ public_html`
+
+You have several options when it comes to how to run the symlink command, including the following:
+- Connect to the hosting server via SSH using an app like Termius.
+- In cPanel, add the commend to a new cron job that runs once a minute. Delete the cron job once it has run.
 
 ## Set up a new pipeline
 To set up a new deployment pipeline:
