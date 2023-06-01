@@ -17,6 +17,7 @@ Before you set up the pipeline, edit the directory on the server (use the file m
 1. Add a folder named "assets" to the "prod" folder.
 1. Add a folder named "releases" to the "prod" folder.
 1. Add a folder named "shared" to the "prod" folder.
+1. Add a folder named "deploy-cache" to the "prod" folder.
 1. Under 'Settings', select 'Show Hidden Files (dotfiles)'.
 1. Add the .env file to the folder named "shared".
 1. In the .env file:
@@ -46,7 +47,7 @@ In the upload action, use the default settings except for the following:
 1. Add the hostname (e.g. name.krystal.uk) and port (722 for Krystal hosting).
 1. Add the SSH username in the login field.
 1. Select 'Password' as the authentication mode and add the SSH password to the field.
-1. For the remote path, select the folder called "prod" (once the pipeline has run, this will change to a folder called "deploy-cache" in the "prod" folder).
+1. For the remote path, select the folder called "deploy-cache" in the "prod" folder.
 
 In the post-deployment action, use the default settings except change the entry in the SSH commands field to the following:
 
