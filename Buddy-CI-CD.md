@@ -32,7 +32,7 @@ After you have run the pipeline:
 
 You have several options when it comes to how to run the symlink command, including the following:
 - Connect to the hosting server via SSH using an app like Termius.
-- In cPanel, add the commend to a new cron job that runs once a minute. Delete the cron job once it has run.
+- In cPanel, add the command to a new cron job that runs once a minute. Delete the cron job once it has run.
 
 ## Set up a new pipeline
 To set up a new deployment pipeline:
