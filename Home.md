@@ -14,6 +14,8 @@ This is Lorinda's wiki which she uses to store the Dev/WebOps information that s
 * [Run a local version of a site](https://github.com/LorindaH/lorinda/wiki/Run-a-local-version-of-a-WordPress-site)
 
 ## Craft CMS
+* [Create a new Craft site](https://github.com/LorindaH/lorinda/wiki/Create-a-new-Craft-site)
+* [Clone an existing Craft site](https://github.com/LorindaH/lorinda/wiki/Clone-an-existing-Craft-site)
 * [Run a local version of a site using DDEV](https://github.com/LorindaH/lorinda/wiki/Run-a-local-version-of-a-Craft-site-using-DDEV)
 * [Update a site](https://github.com/LorindaH/lorinda/wiki/Update-a-Craft-site)
 * [Deploy changes from the remote repo using Buddy](https://github.com/LorindaH/lorinda/wiki/Buddy-CI-CD)
