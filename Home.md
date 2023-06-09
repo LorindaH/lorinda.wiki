@@ -6,6 +6,7 @@ This is Lorinda's wiki which she uses to store the Dev/WebOps information that s
 * [Redirect to a new domain name](https://github.com/LorindaH/lorinda/wiki/Redirect-to-a-new-domain-name)
 * [Use Node, Gulp and Webpack](https://github.com/LorindaH/lorinda/wiki/Use-Node,-Gulp-and-Webpack)
 * [Use Composer](https://github.com/LorindaH/lorinda/wiki/Use-Composer)
+* [Useful Terminal commands](https://github.com/LorindaH/lorinda/wiki/Useful-Terminal-commands)
 
 ## WordPress
 * [Manually migrate a site](https://github.com/LorindaH/lorinda/wiki/Manually-Migrate-a-WordPress-Website)
