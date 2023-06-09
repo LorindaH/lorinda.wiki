@@ -7,7 +7,7 @@ Troubleshooting: On one website, when I imported the database backup that I down
 ### Command-line
 This method requires you to have MySQL available on the command line; download the package from http://dev.mysql.com/downloads/shell/ 
 
-To import a database to a Craft site you can run 'php craft db/restore' in the Terminal, referencing the database file in the command, for example: `php craft db/restore folder/mydb.sql`
+To import a database to a Craft site you can run `php craft db/restore` in the Terminal, referencing the database file in the command, for example: `php craft db/restore folder/mydb.sql`
 
 When referencing the database file, the path has to be relative to the directory that you’re running the command from so it’s easier to add the SQL file to the site’s root folder on your device. If you reference a zipped file this command will unzip it but you could also unzip it before running the command.
 
@@ -18,7 +18,7 @@ Select the database name from the sidebar then select the 'Import' or 'Export' t
 
 When you export an SQL version of the database from phpMyAdmin, select 'Custom - display all possible options' and make sure the checkbox next to 'Add DROP TABLE / VIEW / PROCEDURE / FUNCTION / EVENT / TRIGGER statement' is selected (this means any current data is replaced when you import it).
 
-To open the local database in phpMyAdmin if you're using DDEV, use port 8036 in the URL, e.g. `http://newproject.ddev.site:8036/`. Note that it doesn't support HTTPS, so use HTTP or you'll get an error about the SSL.
+To open the local database in phpMyAdmin if you're using DDEV, use port 8036 in the URL, for example: `http://newproject.ddev.site:8036/`. Note that it doesn't support HTTPS, so use HTTP or you'll get an error about the SSL.
 
 ## Sequel Pro
 Download Sequel Pro from https://sequelpro.com/download  
