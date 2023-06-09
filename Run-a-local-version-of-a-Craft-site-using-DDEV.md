@@ -58,8 +58,3 @@ If you're cloning an existing site, you'll need to import the images before the 
 If you're setting up an existing site that has a file called "gulpfile.js", then the stylesheet might not be set up until you run Gulp (so the front-end won’t look right). If the site has a file called "webpack.config.dev.js" then it uses Webpack instead of Gulp.
 
 Use Gulp or Webpack: https://github.com/LorindaH/lorinda/wiki/Use-Node,-Gulp-and-Webpack
-
-## Open local database
-To open the local database in phpMyAdmin, use port 8036 in the URL, e.g. http://newproject.ddev.site:8036. Note that it doesn't support HTTPS, so use HTTP or you'll get an error about the SSL.
-
-To open the local database in Sequel Pro, run this in the Terminal: `ddev sequelpro`
