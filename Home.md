@@ -7,6 +7,8 @@ This is Lorinda's wiki which she uses to store the Dev/WebOps information that s
 * [Use Node, Gulp and Webpack](https://github.com/LorindaH/lorinda/wiki/Use-Node,-Gulp-and-Webpack)
 * [Use Composer](https://github.com/LorindaH/lorinda/wiki/Use-Composer)
 * [Useful Terminal commands](https://github.com/LorindaH/lorinda/wiki/Useful-Terminal-commands)
+* [Use Gmail's SMTP to send email notifications](https://github.com/LorindaH/lorinda/wiki/SMTP-with-Gmail)
+* [Use SendGrid's SMTP to send email notifications](https://github.com/LorindaH/lorinda/wiki/SMTP-with-SendGrid)
 
 ## WordPress
 * [Manually migrate a site](https://github.com/LorindaH/lorinda/wiki/Manually-Migrate-a-WordPress-Website)
@@ -21,5 +23,6 @@ This is Lorinda's wiki which she uses to store the Dev/WebOps information that s
 * [Update a site](https://github.com/LorindaH/lorinda/wiki/Update-a-Craft-site)
 * [Deploy changes from the remote repo using Buddy](https://github.com/LorindaH/lorinda/wiki/Buddy-CI-CD)
 * [Set up a database](https://github.com/LorindaH/lorinda/wiki/Set-up-a-database-in-for-a-Craft-site)
-
+* [Use SMTP to send email notifications](https://github.com/LorindaH/lorinda/wiki/Use-SMTP-on-a-Craft-site)
+* [Send test emails from your local site](https://github.com/LorindaH/lorinda/wiki/Send-test-emails-from-your-local-site)
 
