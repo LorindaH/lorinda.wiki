@@ -14,11 +14,9 @@ EMAIL_REPLYTO=
 EMAIL_ENCRYPTION=
 ```
 
-For the variable values, use the SMTP details for the email address that you are using to send the emails. If you are working with a client, get them to ask their email provider for these.
+For the variable values, use the SMTP details for the email address that you are using to send the emails. If you are working with a client, get them to ask their email provider for these. Some hosting servers, like Krystal, block port 25, so use a different port if they give you options.
 
-Some hosting servers, like Krystal, block port 25, so use a different port.
-
-I've also documented some information about using [Gmail for SMTP](https://github.com/LorindaH/lorinda/wiki/SMTP-with-Gmail) or [SendGrid for SMTP](https://github.com/LorindaH/lorinda/wiki/SMTP-with-SendGrid).
+I've also documented some information about using [Gmail for SMTP](https://github.com/LorindaH/lorinda/wiki/SMTP-with-Gmail) or [SendGrid for SMTP](https://github.com/LorindaH/lorinda/wiki/SMTP-with-SendGrid), as well as how to use [Mailhog on your local site](https://github.com/LorindaH/lorinda/wiki/Use-Mailhog-to-send-emails-on-your-local-site).
 
 To set up SMTP on your Craft site, do the following:
 1. Log in to the Craft control panel on your local version of the site.
@@ -34,16 +32,3 @@ To set up SMTP on your Craft site, do the following:
 - Password: $EMAIL_PASSWORD
 - Encryption type: $EMAIL_ENCRYPTION
 5. In the email settings, select “Test”.
-
-## Use Mailhog on your local site
-In the .env file on the local site, use something like this:
-```
-EMAIL_HOSTNAME=localhost
-EMAIL_PORT=1025
-EMAIL_AUTHENTICATION=0
-EMAIL_USERNAME=null
-EMAIL_PASSWORD=null
-EMAIL_ENCRYPTION=none
-```
-
-DDEV gives you a way of catching emails out of the box. If you trigger any emails from the local site, they will show up in Mailhog instead of being sent to their addressed recipients. Run the following command in your local site’s terminal to open the UI for Mailhog: `ddev launch -m`
