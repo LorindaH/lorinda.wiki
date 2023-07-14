@@ -1,7 +1,6 @@
 For WordPress sites, we can set up SMTP using a plugin like WP Mail SMTP (originally created by Callum Macdonald, now owned and maintained by the team behind WP Forms): https://wordpress.org/plugins/wp-mail-smtp/
 
 In the email settings (Settings > Email) use the following:
-* From Email: [your email address]
 * Mailer: Send all WordPress emails via SMTP.
 * Return Path: Set the return path to match the From Email
 
