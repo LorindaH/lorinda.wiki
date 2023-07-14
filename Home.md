@@ -7,13 +7,14 @@ This is Lorinda's wiki which she uses to store the Dev/WebOps information that s
 * [Use Node, Gulp and Webpack](https://github.com/LorindaH/lorinda/wiki/Use-Node,-Gulp-and-Webpack)
 * [Use Composer](https://github.com/LorindaH/lorinda/wiki/Use-Composer)
 * [Useful Terminal commands](https://github.com/LorindaH/lorinda/wiki/Useful-Terminal-commands)
-* [Use Gmail or SendGrid's SMTP to send email notifications](https://github.com/LorindaH/lorinda/wiki/Use-Gmail-or-SendGrid's-SMTP-to-send-email-notifications)
+* [Send form email notifications](https://github.com/LorindaH/lorinda/wiki/Use-SMTP-to-send-email-notifications)](https://github.com/LorindaH/lorinda/wiki/Send-form-email-notifications)
 
 ## WordPress
 * [Manually migrate a site](https://github.com/LorindaH/lorinda/wiki/Manually-Migrate-a-WordPress-Website)
 * [Migrate a site using a plugin](https://github.com/LorindaH/lorinda/wiki/Migrate-a-WordPress-site-using-a-plugin)
 * [Change the URLs on a site](https://github.com/LorindaH/lorinda/wiki/Change-the-URLs-on-a-WordPress-site)
 * [Run a local version of a site](https://github.com/LorindaH/lorinda/wiki/Run-a-local-version-of-a-WordPress-site)
+* [Use SMTP to send email notifications](https://github.com/LorindaH/lorinda/wiki/Use-SMTP-on-a-WordPress-site)
 
 ## Craft CMS
 * [Create a new Craft site](https://github.com/LorindaH/lorinda/wiki/Create-a-new-Craft-site)
