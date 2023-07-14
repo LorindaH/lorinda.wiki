@@ -6,4 +6,4 @@ In the email settings (Settings > Email) use the following:
 
 The return path is the address to which any undeliverable message notices (usually known as bounces) are sent. By enabling the return path, those emails will be sent to the email address you entered in the 'From Email' field.
 
-I've documented information about using [Gmail for SMTP](https://github.com/LorindaH/lorinda/wiki/SMTP-with-Gmail) and [SendGrid for SMTP](https://github.com/LorindaH/lorinda/wiki/SMTP-with-SendGrid).
+I've documented more information about [using SMTP to send email notifications](https://github.com/LorindaH/lorinda/wiki/Use-SMTP-to-send-email-notifications).
