@@ -15,7 +15,7 @@ For the variable values, use the SMTP details for the email address that you are
 
 If you are working with a client, get them to ask their email provider for these. 
 
-Some hosting servers, like Krystal, block port 25, so use a different port if they give you options.
+Some hosting servers, like Krystal, block port 25, so use a different port if you are given options.
 
 I've documented more information about [using SMTP to send email notifications](https://github.com/LorindaH/lorinda/wiki/Use-SMTP-to-send-email-notifications), as well as how to use [Mailhog on your local site](https://github.com/LorindaH/lorinda/wiki/Use-Mailhog-to-send-emails-on-your-local-site).
 
