@@ -3,8 +3,8 @@ If the email address you are sending emails from is set up in Gmail, use the fol
 * Port: 587
 * Authentification: Yes
 * Encryption: TLS
-* Use your full Gmail email address as the email username. 
-* The password is the one that you use to log in to Gmail for this email address.
+* Username: your full Gmail email address 
+* Password: the one that you use to log in to Gmail for this email address
 
 If you're using variables in a `.env` file, use the following:
 
