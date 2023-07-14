@@ -26,5 +26,5 @@ Then to enable SMTP in SendGrid:
 
 To authenticate the domain name (to make sure that your emails don’t get stuck in spam):
 1. In the SendGrid dashboard, select “Authenticate domain”.
-1. Select the Domain Name Server (DNS) host used by the domain name (in this case, the domain name is autistica.org.uk).
+1. Select the Domain Name Server (DNS) host used by the domain name.
 1. Select “No” as the option for “Would you also like to brand the links for this domain?”
