@@ -7,8 +7,7 @@ This is Lorinda's wiki which she uses to store the Dev/WebOps information that s
 * [Use Node, Gulp and Webpack](https://github.com/LorindaH/lorinda/wiki/Use-Node,-Gulp-and-Webpack)
 * [Use Composer](https://github.com/LorindaH/lorinda/wiki/Use-Composer)
 * [Useful Terminal commands](https://github.com/LorindaH/lorinda/wiki/Useful-Terminal-commands)
-* [Use Gmail's SMTP to send email notifications](https://github.com/LorindaH/lorinda/wiki/SMTP-with-Gmail)
-* [Use SendGrid's SMTP to send email notifications](https://github.com/LorindaH/lorinda/wiki/SMTP-with-SendGrid)
+* [Use Gmail or SendGrid's SMTP to send email notifications](https://github.com/LorindaH/lorinda/wiki/Use-Gmail-or-SendGrid's-SMTP-to-send-email-notifications)
 
 ## WordPress
 * [Manually migrate a site](https://github.com/LorindaH/lorinda/wiki/Manually-Migrate-a-WordPress-Website)
