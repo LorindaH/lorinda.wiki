@@ -1,0 +1,2 @@
+* [Use Gmail's SMTP to send email notifications](https://github.com/LorindaH/lorinda/wiki/SMTP-with-Gmail)
+* [Use SendGrid's SMTP to send email notifications](https://github.com/LorindaH/lorinda/wiki/SMTP-with-SendGrid)
