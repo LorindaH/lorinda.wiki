@@ -13,7 +13,7 @@ Or get the client to set up the account and then add you by doing the following 
 
 The verification sent when you are enabling SMTP seems to expire (when a client clicked it three days after it was sent it said that verification for that sender had failed). So make sure that the client is aware that they will need to do something on that day.
 
-Enable SMTP in SendGrid:
+Then to enable SMTP in SendGrid:
 1. In the SendGrid account, select “Email API” then “Integration guide”.
 1. Select “SMTP Relay”.
 1. Name the API key “Website CMS” and select “Create Key”.
@@ -24,7 +24,7 @@ Enable SMTP in SendGrid:
 
 [Set up SMTP in the Craft CMS](https://github.com/LorindaH/lorinda/wiki/Use-SMTP-on-a-Craft-site).
 
-Authenticate the domain name to make sure that your emails don’t get stuck in spam:
+To authenticate the domain name (to make sure that your emails don’t get stuck in spam):
 1. In the SendGrid dashboard, select “Authenticate domain”.
 1. Select the Domain Name Server (DNS) host used by the domain name (in this case, the domain name is autistica.org.uk).
 1. Select “No” as the option for “Would you also like to brand the links for this domain?”
