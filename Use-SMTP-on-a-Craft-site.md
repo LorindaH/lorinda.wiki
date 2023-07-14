@@ -14,9 +14,11 @@ EMAIL_REPLYTO=
 EMAIL_ENCRYPTION=
 ```
 
-For the variable values, use the SMTP details for the email address that you are using to send the emails. If you are working with a client, get them to ask their email provider for these. 
+For the variable values, use the SMTP details for the email address that you are using to send the emails. If you are working with a client, get them to ask their email provider for these.
 
 Some hosting servers, like Krystal, block port 25, so use a different port.
+
+I've also documented some information about using [Gmail for SMTP](https://github.com/LorindaH/lorinda/wiki/SMTP-with-Gmail) or [SendGrid for SMTP](https://github.com/LorindaH/lorinda/wiki/SMTP-with-SendGrid).
 
 To set up SMTP on your Craft site, do the following:
 1. Log in to the Craft control panel on your local version of the site.
@@ -32,22 +34,6 @@ To set up SMTP on your Craft site, do the following:
 - Password: $EMAIL_PASSWORD
 - Encryption type: $EMAIL_ENCRYPTION
 5. In the email settings, select “Test”.
-
-
-
-## Use SendGrid SMTP
-If you’re using a SendGrid account to send emails, use the following in your .env file:
-```
-EMAIL_HOSTNAME=smtp.sendgrid.net
-EMAIL_PORT=465
-EMAIL_USERNAME=apikey
-EMAIL_AUTHENTICATION=1
-EMAIL_ENCRYPTION=ssl
-```
-
-Use the API key as the email password.
-
-[How to set up the SendGrid API](https://github.com/LorindaH/lorinda/wiki/SMTP-with-SendGrid).
 
 ## Use Mailhog on your local site
 In the .env file on the local site, use something like this:
