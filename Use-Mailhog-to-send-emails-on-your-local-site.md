@@ -1,4 +1,4 @@
-In the .env file on the local site, use something like this:
+In the .env file on the local site, use something like this to send emails:
 ```
 EMAIL_HOSTNAME=localhost
 EMAIL_PORT=1025
