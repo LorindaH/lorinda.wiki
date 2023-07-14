@@ -1,14 +1,14 @@
 If you can't get the SMTP details for your email address, you could use SendGrid to send email notifications. You can send up to 100 emails per day for free. 
 
 To set up an account:
-1. Set up a free account on SendGrid using an email subaddress (e.g. lori+clientname@williamjoseph.co.uk): https://sendgrid.com/ 
+1. Set up a free account on SendGrid using an email subaddress (e.g. lori+clientname@domainname.co.uk): https://sendgrid.com/ 
 1. Click the verification email sent to the email address you used for the account.
 1. When you try to log in again, it’ll force you to set up two-factor authentication (the only option they give you is to use a mobile phone number).
 
 Or get the client to set up the account and then add you by doing the following in the account:
 1. Select “Teammates” in the left sidebar.
 1. Select “Add Teammate”.
-1. Add the email address “lori+clientname@williamjoseph.co.uk”.
+1. Add the email address “lori+clientname@domainname.co.uk”.
 1. Select “Invite”.
 
 The verification sent when you are enabling SMTP seems to expire (when a client clicked it three days after it was sent it said that verification for that sender had failed). So make sure that the client is aware that they will need to do something on that day.
