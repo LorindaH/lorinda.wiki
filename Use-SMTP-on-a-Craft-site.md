@@ -60,7 +60,7 @@ EMAIL_ENCRYPTION=ssl
 
 Use the API key as the email password.
 
-Details of how to set up the SendGrid API: https://docs.google.com/document/d/15ZYmrZbUOdtyIon6dgPoKl0dltQ0ajDvp6B4j-1QYow/edit?usp=sharing 
+[How to set up the SendGrid API](https://github.com/LorindaH/lorinda/wiki/SMTP-with-SendGrid).
 
 ## Use Mailhog on your local site
 In the .env file on the local site, use something like this:
