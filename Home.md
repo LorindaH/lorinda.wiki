@@ -7,7 +7,7 @@ This is Lorinda's wiki which she uses to store the Dev/WebOps information that s
 * [Use Node, Gulp and Webpack](https://github.com/LorindaH/lorinda/wiki/Use-Node,-Gulp-and-Webpack)
 * [Use Composer](https://github.com/LorindaH/lorinda/wiki/Use-Composer)
 * [Useful Terminal commands](https://github.com/LorindaH/lorinda/wiki/Useful-Terminal-commands)
-* [Send form email notifications](https://github.com/LorindaH/lorinda/wiki/Use-SMTP-to-send-email-notifications)](https://github.com/LorindaH/lorinda/wiki/Send-form-email-notifications)
+* [Send form email notifications](https://github.com/LorindaH/lorinda/wiki/Send-form-email-notifications)
 
 ## WordPress
 * [Manually migrate a site](https://github.com/LorindaH/lorinda/wiki/Manually-Migrate-a-WordPress-Website)
