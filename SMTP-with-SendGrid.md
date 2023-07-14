@@ -22,6 +22,11 @@ Then to enable SMTP in SendGrid:
 1. Email the client to ask them to click on the link labeled “Verify Single Sender” in the email from SendGrid.
 1. The email sender will be verified a few minutes after clicking on the verification link.
 
+If you have access to the DNS, you can authenticate the domain name to make sure that your emails don’t get stuck in spam:
+1. In the SendGrid dashboard, select “Authenticate domain”.
+1. Select the Domain Name Server (DNS) host used by the domain name.
+1. Select “No” as the option for “Would you also like to brand the links for this domain?”
+
 Use the following in your `.env` file with the API key as the email password:
 ```
 EMAIL_HOSTNAME=smtp.sendgrid.net
@@ -32,8 +37,3 @@ EMAIL_ENCRYPTION=ssl
 ```
 
 [See details about setting up SMTP in the Craft CMS](https://github.com/LorindaH/lorinda/wiki/Use-SMTP-on-a-Craft-site).
-
-To authenticate the domain name (to make sure that your emails don’t get stuck in spam):
-1. In the SendGrid dashboard, select “Authenticate domain”.
-1. Select the Domain Name Server (DNS) host used by the domain name.
-1. Select “No” as the option for “Would you also like to brand the links for this domain?”
