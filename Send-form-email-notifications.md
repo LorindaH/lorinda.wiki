@@ -1,6 +1,13 @@
 A website not sending emails is a common issue. This means when someone fills in a form, you don’t receive the email notification to let you know it’s been submitted. This document has information to help you with troubleshooting and some workarounds. 
 
-## Use remote mail exchanger
+## Send via SMTP
+Some hosting servers are not being configured to use the PHP mail() function. Even if they would allow it to work, many email service providers use a variety of tools to reduce email spam. These tools often try to detect that an email is originating from the location it claims to be originating from (and emails sent by websites fail this test).
+
+SMTP (Simple Mail Transfer Protocol) is the industry standard for sending emails. Unlike the PHP mail function, SMTP uses proper authentication which increases email deliverability.
+
+[Use SMTP to send email notifications](https://github.com/LorindaH/lorinda/wiki/Use-SMTP-to-send-email-notifications).
+
+## Use the remote mail exchanger
 Usually, the website is hosted on our hosting server, and email is set up by the client’s IT company and hosted on a separate server (e.g. Gmail). If the server that hosts the website thinks it also hosts the email, the email won’t get sent. 
 
 To get the email sent, select “Remote Mail Exchanger” in the hosting settings (instead of "Local Mail Exchanger"). To do this, go to the Email section of the hosting control panel, and select “Email Routing”. These instructions are for cPanel, but other hosting control panels are similar (they may just word things a bit differently). For example, in Plesk, I unticked “Activate mail service on this domain” in the mail service settings.
@@ -14,13 +21,6 @@ For security purposes, some hosts have specific criteria you need to meet before
 Make sure you’re sending from an email on the website's domain name, e.g. if the website is on yourdomain.co.uk, send from contact@yourdomain.co.uk. Using any other email address greatly increases the chances that your email will appear in someone’s spam folder, and it also looks unprofessional. Make sure you enter the email address in the form’s advanced settings as if the field is left blank, email notifications will send from the WordPress admin email (the one in the WordPress dashboard under: General > Settings).
 
 Make sure emails are sent “to” and “from” different email addresses. As an example, send to contact@yourdomain.co.uk and from admin@yourdomain.co.uk (not to contact@yourdomain.co.uk and from contact@yourdomain.co.uk). This also means the email notification may not send if you use the same email to test the forms that you have set up for the “from” email.
-
-## Send via SMTP
-Some hosting servers are not being configured to use the PHP mail() function. Even if they would allow it to work, many email service providers use a variety of tools to reduce email spam. These tools often try to detect that an email is originating from the location it claims to be originating from (and emails sent by websites fail this test).
-
-SMTP (Simple Mail Transfer Protocol) is the industry standard for sending emails. Unlike the PHP mail function, SMTP uses proper authentication which increases email deliverability. 
-
-
 
 ## Bypass SSL certificate
 One of my sites set up on GoDaddy hosting couldn’t send email through the plugin. The SMTP debugging output included this:
