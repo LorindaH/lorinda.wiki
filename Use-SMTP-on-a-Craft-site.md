@@ -1,6 +1,4 @@
-SMTP stands for Simple Mail Transfer Protocol (SMTP). SMTP is the email protocol that allows you to send messages from one email account to another email account. If email notifications aren't being received from your website, you probably need to use SMTP.
-
-To get started, add the following variables to your `.env` file:
+To get started with SMTP on your Craft site, add the following variables to your `.env` file:
 ```
 EMAIL_HOSTNAME=
 EMAIL_PORT=
@@ -19,7 +17,7 @@ If you are working with a client, get them to ask their email provider for these
 
 Some hosting servers, like Krystal, block port 25, so use a different port if they give you options.
 
-I've documented information about [using SMTP to send email notifications](https://github.com/LorindaH/lorinda/wiki/Use-SMTP-to-send-email-notifications), as well as how to use [Mailhog on your local site](https://github.com/LorindaH/lorinda/wiki/Use-Mailhog-to-send-emails-on-your-local-site).
+I've documented more information about [using SMTP to send email notifications](https://github.com/LorindaH/lorinda/wiki/Use-SMTP-to-send-email-notifications), as well as how to use [Mailhog on your local site](https://github.com/LorindaH/lorinda/wiki/Use-Mailhog-to-send-emails-on-your-local-site).
 
 To set up SMTP on your Craft site, do the following:
 1. Log in to the Craft control panel on your local version of the site.
