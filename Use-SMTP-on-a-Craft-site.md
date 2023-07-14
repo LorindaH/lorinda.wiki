@@ -8,6 +8,7 @@ EMAIL_PASSWORD=
 EMAIL_SENDER_NAME=
 EMAIL_FROM=
 EMAIL_REPLYTO=
+EMAIL_AUTHENTICATION=
 EMAIL_ENCRYPTION=
 ```
 
@@ -29,6 +30,7 @@ To set up SMTP on your Craft site, do the following:
 - Sender Name: $EMAIL_SENDER_NAME
 - Hostname: $EMAIL_HOSTNAME
 - Port: $EMAIL_PORT
+- Use authentication: $EMAIL_AUTHENTICATION
 - Username: $EMAIL_USERNAME
 - Password: $EMAIL_PASSWORD
 - Encryption type: $EMAIL_ENCRYPTION
