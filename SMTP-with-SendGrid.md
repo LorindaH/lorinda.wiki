@@ -37,3 +37,5 @@ EMAIL_ENCRYPTION=ssl
 ```
 
 [See details about setting up SMTP in the Craft CMS](https://github.com/LorindaH/lorinda/wiki/Use-SMTP-on-a-Craft-site).
+
+[See details about setting up SMTP in the WordPress CMS](https://github.com/LorindaH/lorinda/wiki/Use-SMTP-on-a-WordPress-site).
