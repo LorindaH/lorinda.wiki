@@ -25,7 +25,7 @@ If you have any sites on Krystal's hosting servers running Composer 1 and you ne
 
 Then log out of the terminal and back in again. Composer 2 will now be up and running. Be careful doing this though as there are differences between Composer 1 and 2 (we usually get Joe to update any custom modules first).
 
-## Downgrade to Composer 1
+## Downgrade locally to Composer 1
 
 If `composer_version: "1"` is specified in the DDEV config file (.ddev > config.yaml), but the local site is using Composer 2, you can errors for things that have been depreciated. 
 
