@@ -37,9 +37,10 @@ To edit a file:
 
 ## Composer
 * Install the dependencies listed in the composer file (plugins, etc): `composer install`
+* Check which version of Composer is installed: `composer -v`
 
 ## Node
-* Check Node is installed (you could also use “node --version”): `node -v`
+* Check which version of Node is installed (you could also use “node --version”): `node -v`
 * Verify which version of NVM (Node Version Manager) is installed: `command -v nvm`
 * Install the latest release of Node: `nvm install node`
 * Install a specific version of Node (replace `<version>` with the version number): `nvm install <version>`
