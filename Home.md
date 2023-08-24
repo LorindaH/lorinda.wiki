@@ -2,6 +2,7 @@ This is Lorinda's wiki which she uses to store the Dev/WebOps information that s
 
 ## WordPress and Craft
 * [Export and import the database](https://github.com/LorindaH/lorinda/wiki/Export-and-import-a-CMS-database)
+* [Open a local SQL database](https://github.com/LorindaH/lorinda/wiki/Open-a-local-SQL-database)
 * [Deploy changes from the remote repo in the Terminal](https://github.com/LorindaH/lorinda/wiki/Deploy-changes-from-the-remote-repo)
 * [Redirect to a new domain name](https://github.com/LorindaH/lorinda/wiki/Redirect-to-a-new-domain-name)
 * [Use Node, Gulp and Webpack](https://github.com/LorindaH/lorinda/wiki/Use-Node,-Gulp-and-Webpack)
