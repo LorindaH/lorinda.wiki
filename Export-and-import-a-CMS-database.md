@@ -18,15 +18,11 @@ Select the database name from the sidebar then select the 'Import' or 'Export' t
 
 When you export an SQL version of the database from phpMyAdmin, select 'Custom - display all possible options' and make sure the checkbox next to 'Add DROP TABLE / VIEW / PROCEDURE / FUNCTION / EVENT / TRIGGER statement' is selected (this means any current data is replaced when you import it).
 
-To open the local database in phpMyAdmin if you're using DDEV, use port 8036 in the URL, for example: `http://newproject.ddev.site:8036/`. Note that it doesn't support HTTPS, so use HTTP or you'll get an error about the SSL.
-
 ## Sequel Pro
 Download Sequel Pro from https://sequelpro.com/download  
 
 Once you’ve installed the Sequel Pro app, select the plus symbol at the bottom of the app window and add the database using the host details.
 To import a database select 'File' then 'Import'.
-
-To open the local database in Sequel Pro if you're using DDEV, run this in the Terminal: `ddev sequelpro`
 
 If when importing a database you get an error message saying the file could not be read in Unicode (UTF-8) then try Western (Mac OS Roman) instead.
 
