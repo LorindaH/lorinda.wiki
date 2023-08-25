@@ -19,8 +19,6 @@ Select the database name from the sidebar then select the 'Import' or 'Export' t
 When you export an SQL version of the database from phpMyAdmin, select 'Custom - display all possible options' and make sure the checkbox next to 'Add DROP TABLE / VIEW / PROCEDURE / FUNCTION / EVENT / TRIGGER statement' is selected (this means any current data is replaced when you import it).
 
 ## Sequel Pro
-Download Sequel Pro from https://sequelpro.com/download
-
 Before you get started, make sure that the database file you downloaded is unzipped.
 
 To import a database:
