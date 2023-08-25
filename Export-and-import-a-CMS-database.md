@@ -19,10 +19,19 @@ Select the database name from the sidebar then select the 'Import' or 'Export' t
 When you export an SQL version of the database from phpMyAdmin, select 'Custom - display all possible options' and make sure the checkbox next to 'Add DROP TABLE / VIEW / PROCEDURE / FUNCTION / EVENT / TRIGGER statement' is selected (this means any current data is replaced when you import it).
 
 ## Sequel Pro
-Download Sequel Pro from https://sequelpro.com/download  
+Download Sequel Pro from https://sequelpro.com/download
 
-Once you’ve installed the Sequel Pro app, select the plus symbol at the bottom of the app window and add the database using the host details.
-To import a database select 'File' then 'Import'.
+Before you get started, make sure that the database file you downloaded is unzipped.
+
+To import a database:
+1. [Open Sequel Pro and connect to the database](https://docs.google.com/document/d/1zweAadT-g5bbzPgjdgWQ8YoX8Qg_skrWmQtmQmVYSgY/edit?usp=sharing).
+1. Use the drop-down field in the top-left to choose a database to open.
+1. Select all the tables in the database.
+1. Select the settings (cog icon) at the bottom of the window.
+1. Select “Delete Tables”.
+1. In the window that opens, enable “Force delete” and then select “Delete”.
+1. Select “File” then “Import”.
+1. Select the database file that you want to import. It can take a little while to complete.
 
 If when importing a database you get an error message saying the file could not be read in Unicode (UTF-8) then try Western (Mac OS Roman) instead.
 
