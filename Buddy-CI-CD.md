@@ -58,15 +58,6 @@ In the upload action, use the default settings except for the following:
 In the post-deployment action, use the default settings except change the entry in the SSH commands field to the following:
 
 ```
-npm install
-gulp build
-rm -rf node_modules
-
-Upload files action
-IGNORE FILES USING PATHS AND PATTERNS
-node_modules/
-
-
 # If we've got this far, we can symlink current to our new release
 if [ -d "releases/$BUDDY_EXECUTION_REVISION" ] && [ "$BUDDY_EXECUTION_REFRESH" = "true" ];
 then
