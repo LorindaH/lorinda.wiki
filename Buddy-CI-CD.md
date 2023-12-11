@@ -49,6 +49,7 @@ To set up a new deployment pipeline:
 
 In the upload action, use the default settings except for the following:
 1. Select 'Pipeline Filesystem' as the source.
+1. Under "Ignore files using paths and patterns", add "node_modules/".
 1. Add the hostname (e.g. name.krystal.uk) and port (722 for Krystal hosting).
 1. Add the SSH username in the login field.
 1. Select 'Password' as the authentication mode and add the SSH password to the field.
