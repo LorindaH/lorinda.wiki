@@ -57,6 +57,15 @@ In the upload action, use the default settings except for the following:
 In the post-deployment action, use the default settings except change the entry in the SSH commands field to the following:
 
 ```
+npm install
+gulp build
+rm -rf node_modules
+
+Upload files action
+IGNORE FILES USING PATHS AND PATTERNS
+node_modules/
+
+
 # If we've got this far, we can symlink current to our new release
 if [ -d "releases/$BUDDY_EXECUTION_REVISION" ] && [ "$BUDDY_EXECUTION_REFRESH" = "true" ];
 then
@@ -77,15 +86,21 @@ cd releases/$BUDDY_EXECUTION_REVISION
 echo "Running Composer installation..."
 composer install --no-dev --no-progress --no-scripts --no-interaction --prefer-dist --optimize-autoloader --ignore-platform-reqs
 
-# Copy required files from the shared directory
-echo "Applying .env, .htaccess"
-cp ../../shared/.env .env
-cp ../../shared/.htaccess ./web/.htaccess
-
 # Symlink assets folder to the shared location
+# rm .env
+ln -s ../../shared/.env .env
 cd web
+# rm .htaccess
+ln -s ../../../shared/.htaccess .htaccess
+# assets
 rm -rf assets
-ln -s ../../../assets assets
+ln -s ../../../shared/assets assets
+cd ..
+cd storage
+rm -rf backups
+ln -s ../../../shared/backups backups
+rm -rf logs
+ln -s ../../../shared/logs logs
 cd ..
 
 # Ensure the craft script is executable
@@ -108,7 +123,7 @@ echo "Linking current to revision: $BUDDY_EXECUTION_REVISION"
 rm -f current
 ln -s releases/$BUDDY_EXECUTION_REVISION current
 
-# Trim releases beyond the last 3
+# Trim releases beyond last 3
 echo "Removing old releases"
 cd releases && ls -t | tail -n +4 | xargs rm -rf
 ```
