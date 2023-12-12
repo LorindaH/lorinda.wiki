@@ -18,8 +18,9 @@ Before you set up the pipeline, edit the directory on the server (use the file m
 1. Add a folder named "releases" to the "prod" folder.
 1. Add a folder named "shared" to the "prod" folder.
 1. Add a folder named "deploy-cache" to the "prod" folder.
-1. Under 'Settings', select 'Show Hidden Files (dotfiles)'.
+1. Add a folder named "backups" to the folder named "shared".
 1. Add a folder named "logs" to the folder named "shared".
+1. Under "Settings", select "Show Hidden Files (dotfiles)".
 1. Add the .env file to the folder named "shared".
 1. In the .env file:
    1. Change the environment to "staging".
