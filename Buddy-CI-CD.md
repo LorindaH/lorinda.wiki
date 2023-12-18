@@ -14,19 +14,19 @@ The deployment pipeline must be triggered manually by clicking the 'Run Pipeline
 ## Edit the server directory 
 Before you set up the pipeline, edit the directory on the server (use the file manager in cPanel or an FTP app like Filezilla):
 1. In the root directory, add a folder named "prod" for our live site. (We’d name this folder “staging” for a staging site.)
-1. Add a folder named "assets" to the "prod" folder.
 1. Add a folder named "releases" to the "prod" folder.
 1. Add a folder named "shared" to the "prod" folder.
 1. Add a folder named "deploy-cache" to the "prod" folder.
-1. Add a folder named "backups" to the folder named "shared".
-1. Add a folder named "logs" to the folder named "shared".
+1. Add a folder named "assets" to the "shared" folder.
+1. Add a folder named "backups" to the "shared" folder.
+1. Add a folder named "logs" to the "shared" folder.
 1. Under "Settings", select "Show Hidden Files (dotfiles)".
-1. Add the .env file to the folder named "shared".
+1. Add the .env file to the "shared" folder.
 1. In the .env file:
    1. Change the environment to "staging".
    1. Add the values for the app ID and security key (copy them from the local site).
    1. Add the staging site's database name, database username, database password, and primary site URL.
-1. Add the .htaccess file to the folder named "shared".
+1. Add the .htaccess file to the "shared" folder.
 
 After you have run the pipeline:
 1. Delete the folder named "public_html".
