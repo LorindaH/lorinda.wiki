@@ -3,6 +3,8 @@ You’d need to follow these steps when:
 - someone else is working on the site and you’ve pulled Git commits from the repo; or
 - you’re deploying Git commits to a remote/hosting server.
 
+Run `craft up` (or `ddev craft up` if it's on your local site) to run pending migrations and apply project config changes. Alternatively, see the details below.
+
 ## Update the Craft CMS or plugins
 
 If there are any updates to the Craft CMS or plugins run the following commands in the Terminal:
@@ -13,7 +15,7 @@ If there are any updates to the Craft CMS or plugins run the following commands 
 
 ## Update the project config
 
-If there are any updates to the config file, you’ll see a notification in the Craft control panel that says, “Your project config YAML files contain pending changes.” You could click the button in the notification (labeled “Review”) and follow the instructions in the control panel but you’ll be given several options to choose from. It’s easier to run `php craft project-config/apply` or `ddev php craft project-config/apply` if it's on your local site.
+If there are any updates to the config file, you’ll see a notification in the Craft control panel that says, “Your project config YAML files contain pending changes.” You could click the button in the notification (labelled “Review”) and follow the instructions in the control panel but you’ll be given several options. It’s easier to run `php craft project-config/apply` or `ddev php craft project-config/apply` if it's on your local site.
 
 ## Update the CSS or JS files
 
