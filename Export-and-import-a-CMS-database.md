@@ -14,18 +14,18 @@ If you get a 500 internal server error as the subprocess (php) failed to send co
 
 ## Command-line
 
-When referencing the database file, the path has to be relative to the directory that you’re running the command from so it’s easier to add the SQL file to the site’s root folder. 
+When referencing the database file, the path has to be relative to the directory that you’re running the command from so it’s easier to add the SQL file to the folder where you are running the command. 
 
 To import a database to a Craft CMS you can run `php craft db/restore` in the Terminal, referencing the database file in the command, for example: `php craft db/restore folder/mydb.sql`
 
-If you reference a zipped file this command will unzip it but you could also unzip it before running the command. This method requires you to have MySQL available on the command line; download the package from http://dev.mysql.com/downloads/shell/ 
+If you reference a zipped file this command will unzip it but you could also unzip it before running the command. This method requires you to have MySQL available on the command line (download the package from [dev.mysql.com](http://dev.mysql.com/downloads/shell/)).
 
 You can also run something like this if you're using Krystal hosting: `mysql -u krystald_myuser -p krystald_mydata < mydumpfile.sql`
 
-Connect to the server using SSH and then run your command (I used Termius). When you hit return, you’ll be prompted to enter the password for the database user. Enter it and press return again to start the import (it’ll take a while to do this).
+Connect to the server using SSH and then run your command (I use Termius). When you hit return, you’ll be prompted to enter the password for the database user. Enter it and press return again to start the import (it’ll take a while to do this).
 
 To import the database in this way, you need to have the following information:
-- The location and filename of your database dump file (this often has a .sql extension, and you can upload it to your home directory using FTP).
+- The location and filename of your database dump file (this often has a .sql extension, and you can upload it to your home directory using FTP). It has to be extracted (not compressed, e.g. a zip file). 
 - The name of the database you want to import into (the database must already exist, so create it if you haven’t already done so).
 - A valid database username (and password) with full permissions to the database.
 
@@ -35,7 +35,7 @@ Here's a breakdown of the command:
 - `-p`: This tells MySQL that you will enter a password manually.
 - `krystald_mydata`: This is the full name of the database you want to import into.
 - `<`: this is the redirection symbol; here, it’s saying to take what’s on the right and send it to what’s on the left.
-- `mydumpfile.sql`: This is the MySQL backup/dump file you want to import. It has to be extracted (not compressed, e.g. a zip file). In this example, the file is in the current working directory, so it does not need to be preceded by a path. If your dump file is located in a different folder, either change to that folder and run the command from there or include the full path to the dump file.
+- `mydumpfile.sql`: This is the MySQL backup/dump file you want to import. In this example, the file is in the current working directory, so it does not need to be preceded by a path. If your dump file is located in a different folder, either change to that folder and run the command from there or include the full path to the dump file.
 
 ## Sequel Pro
 Before you get started, make sure that the database file you downloaded is unzipped.
@@ -54,4 +54,3 @@ If when importing a database you get an error message saying the file could not 
 
 ## Lando
 To import a database when using Lando to run a local site, you can run “lando db-import” in the Terminal, referencing the database file in the command, for example: `lando db-import mydb.sql.gz`
-
