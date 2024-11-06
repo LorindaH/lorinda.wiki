@@ -11,7 +11,7 @@ If there are any updates to the Craft CMS or plugins run the following commands 
 
 1. To clear all the Craft caches (asset caches, asset indexing data, asset transform index, compiled classes, compiled templates, and control panel resources), run `php craft clear-caches/all` or `ddev php craft clear-caches/all` if it's on your local site.
 1. To install the ver­sions of the Craft CMS or plugins in the composer.lock file, run `composer install` or `ddev composer install` if it's on your local site.
-1. To apply all new migrations (migrations are PHP classes that make one-time changes to the system), run `php craft migrate/all` or `ddev php craft migrate/all` if it's on your local site.
+1. To apply all new migrations (migrations are PHP classes that make one-time changes to the system), run `php craft migrate/all` or `ddev php craft migrate/all` if it's on your local site. You can also run this if you've imported a database from a website on an older version of Craft CMS.
 
 ## Update the project config
 
