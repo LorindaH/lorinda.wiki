@@ -18,7 +18,7 @@ To make a copy of the William Joseph boilerplate, do the following:
 1. Open the GitHub Desktop app.
 1. Clone the boilerplate:
    1. Select ‘Clone Repository’ under the drop-down button labelled ‘Add’.
-   1. Select the boilerplate (wj-craft4-boilerplate) from the list of repositories.
+   1. Select the boilerplate (wj-craft5-boilerplate) from the list of repositories.
    1. In the local path field, create a new folder on your device (e.g. /Users/lorinda/Sites/reponame).
 1. Open the project’s root directory in Terminal: 
    1. Open the folder in Visual Studio Code (you can do this from GitHub Desktop). 
