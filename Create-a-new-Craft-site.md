@@ -14,7 +14,7 @@ Composer will take a few minutes to load everything. Once it’s done you’ll s
 ## Option 2: Use the boilerplate
 
 To make a copy of the William Joseph boilerplate, do the following:
-1. In GitHub, add a new private repo to the WJ organisation (WilliamJosephLtd). 
+1. In GitHub, add a new private repo to the WJ organisation (WilliamJosephLtd). Don't add any files, e.g. README.
 1. Open the GitHub Desktop app.
 1. Clone the boilerplate:
    1. Select ‘Clone Repository’ under the drop-down button labelled ‘Add’.
