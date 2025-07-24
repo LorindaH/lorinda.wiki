@@ -54,3 +54,11 @@ If when importing a database you get an error message saying the file could not 
 
 ## Lando
 To import a database when using Lando to run a local site, you can run “lando db-import” in the Terminal, referencing the database file in the command, for example: `lando db-import mydb.sql.gz`
+
+## DDEV
+To export the default local database when using DDEV, run `ddev export-db -f project-name.sql.gz`, replacing `project-name` with your DDEV project name.
+
+To import the database into your local site:
+
+1. Open the root folder in the Terminal and run: `ddev import-db`
+1. When prompted, add the file path for the database you downloaded, for example: `/Users/lorinda/Downloads/newproject.sql`
