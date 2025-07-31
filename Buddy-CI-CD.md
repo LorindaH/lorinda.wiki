@@ -45,8 +45,13 @@ To set up a new deployment pipeline:
 1. Select "New pipeline" and name it "Deploy to production".
 1. In the pipeline settings, select "Manually" as the trigger and the main branch as the branch under code scope (e.g. ‘main’).
 1. Select "Add pipeline" to confirm.
-1. For the first action, select the Gulp action from the list of actions.
-1. In the settings for the Gulp action, replace `gulp` with `gulp build` so we don’t get stuck trying to hot reload the site and add the line `rm -rf node_modules` to remove the "node_modules" folder.
+1. For the first action, select the Node.js action from the list of actions.
+1. In the settings for the Node action, replace the commands with:
+```
+# Vite
+npm ci
+npm run build
+```
 1. Select the plus sign to add another action and select the Atomic Deployment template from under "Upload". This adds two actions: one to upload the files and one for post-deployment.
 
 In the upload action, use the default settings except for the following:
