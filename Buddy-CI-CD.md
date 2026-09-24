@@ -63,7 +63,7 @@ In the upload action, use the default settings except for the following:
 1. Add the hostname (e.g. name.krystal.uk) and port (722 for Krystal hosting).
 1. Add the SSH username in the login field.
 1. Select 'Password' as the authentication mode and add the SSH password to the field.
-1. For the remote path, select the folder called "deploy-cache" in the "prod" folder.
+1. For the remote path, select the folder called "deploy-cache" in the "prod" folder, e.g `/home/someorg/prod/deploy-cache`.
 
 In the post-deployment action, use the default settings except change the entry in the SSH commands field to the following:
 
