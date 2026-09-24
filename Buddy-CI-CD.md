@@ -47,7 +47,7 @@ To set up a new deployment pipeline:
 1. Select "Add pipeline" to confirm.
 1. For the first action, select the Node.js action from the list of actions.
 1. Edit the version of Node to match what you're using on the local site (in DDEV).
-1. Select the plus sign to add another action and select the Atomic Deployment template from under "Upload". This adds two actions: one to upload the files and one for post-deployment.
+1. Select the plus sign to add another action and select the Atomic Deployment template. This adds two actions: one to upload the files and one for post-deployment.
 
 In the settings for the Node action, replace the commands with:
 ```
@@ -58,7 +58,8 @@ npm run build
 
 In the upload action, use the default settings except for the following:
 1. Select 'Pipeline Filesystem' as the source.
-1. Under "Ignore files using paths and patterns", add "node_modules/".
+1. Make sure 'Delete files removed in changeset' is enabled.
+1. Under 'Ignore files using paths and patterns', add: node_modules/
 1. Add the hostname (e.g. name.krystal.uk) and port (722 for Krystal hosting).
 1. Add the SSH username in the login field.
 1. Select 'Password' as the authentication mode and add the SSH password to the field.
