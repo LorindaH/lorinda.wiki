@@ -122,7 +122,7 @@ cd ../../
 
 # Symlink this release as current
 echo "Linking current to revision: $BUDDY_EXECUTION_REVISION"
-rm -f current
+rm -rf current
 ln -s releases/$BUDDY_EXECUTION_REVISION current
 
 # Trim releases beyond last 3
